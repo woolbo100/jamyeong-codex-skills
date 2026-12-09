@@ -1,0 +1,12 @@
+{
+  "name": "MODERN MINIMAL",
+  "style": "minimal",
+  "colors": {
+    "primary": "#1C2527",
+    "secondary": "#344345",
+    "accent": "#BEE1D5",
+    "background": "#F4F6F4",
+    "text": "#1C2527",
+    "highlight": "#365E55"
+  }
+}

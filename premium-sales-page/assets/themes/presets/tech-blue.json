@@ -1,0 +1,22 @@
+{
+  "name": "TECH BLUE",
+  "style": "tech",
+  "colors": {
+    "primary": "#101630",
+    "secondary": "#211740",
+    "accent": "#7CB5FF",
+    "background": "#EDF2FF",
+    "text": "#192341",
+    "highlight": "#3A42A5"
+  },
+  "art": {
+    "layout": "swiss",
+    "typography": "technical",
+    "visual": "device",
+    "layouts": {
+      "hero": "cinematic",
+      "mockup": "layering",
+      "gallery": "swiss"
+    }
+  }
+}

@@ -1,0 +1,786 @@
+{
+  "schema_version": "0.3",
+  "project_id": "book-fog-friends",
+  "title": "안개 속 한 걸음",
+  "subtitle": "도담과 솔이 나란히 찾은 길",
+  "age_group": "5~7세",
+  "author": null,
+  "scene_count": 10,
+  "book_format": {
+    "name": "A4 세로형",
+    "width": 210,
+    "height": 297,
+    "unit": "mm"
+  },
+  "image_aspect_ratio": "210:297",
+  "story_summary": [
+    "도담은 안개가 내려앉은 초원으로 아침 산책을 나갔어요.",
+    "토끼풀 잎 밑에서 길을 잃은 달팽이 솔이 도담을 불렀어요.",
+    "솔은 물돌집이라는 곳에 돌아가고 싶었어요.",
+    "도담은 솔을 돕고 싶어 갈림길까지 먼저 달렸어요.",
+    "하지만 돌아보니 솔은 아직 저만큼 뒤에 있었어요.",
+    "도담은 솔 옆으로 되돌아가 걸음을 맞췄어요.",
+    "둘이 잠시 멈추자 안개 너머로 물이 돌을 두드리는 소리가 들렸어요.",
+    "솔은 그 소리를 기억하고 가까워지는 쪽으로 앞장섰어요.",
+    "물가에 흰 돌 세 개가 나타났고 솔은 그 사이에서 자기 집을 찾았어요.",
+    "도담은 솔의 집 앞에서 헤어지기 아쉬운 인사를 했어요.",
+    "돌아오는 길에 도담은 아침에 지나쳤던 새순을 발견했어요.",
+    "다음 날 두 친구는 작은 것들을 함께 바라보며 천천히 걸었어요."
+  ],
+  "style": {
+    "mood": "가만히 귀 기울일 때 생기는 다정함과 작은 호기심",
+    "background_style": "진주빛 안개가 낀 이끼 초원, 토끼풀, 잔잔한 물길과 하얀 돌 세 개",
+    "illustration_style": "종이 결이 보이는 수채화와 가는 색연필 선, 이끼색과 부드러운 호박빛"
+  },
+  "characters": [
+    {
+      "id": "char-dodam",
+      "name": "도담",
+      "role": "protagonist",
+      "personality_kr": "재빠르고 호기심 많으며 친구 곁에 머무는 법을 배운다.",
+      "appearance_kr": "동그란 밤색 고슴도치, 아이보리색 얼굴과 배, 진한 눈, 둥근 짧은 팔다리, 파란 천 주머니.",
+      "prompt_en": "Dodam, a small round young hedgehog with tapered chestnut spines, ivory face and belly, dark bead eyes, short rounded limbs, tiny charcoal nose and a cobalt-blue cloth satchel across his chest. His eager expression softens when he listens. Keep a low, round silhouette, visible blue cloth strap, warm matte fur, and tactile watercolor and colored-pencil rendering.",
+      "reference_images": []
+    },
+    {
+      "id": "char-sol",
+      "name": "솔",
+      "role": "supporting",
+      "personality_kr": "처음에는 겁이 나지만 소리를 주의 깊게 듣고 차근차근 길을 찾는다.",
+      "appearance_kr": "연한 연두색 몸, 라벤더색 나선 껍데기, 둥근 끝의 가는 더듬이 두 개.",
+      "prompt_en": "Sol, a tiny pale leaf-green snail with two slim feelers rounded at their tips and a smooth dusty lavender shell with one clearly visible spiral. Show gentle cautious attention through feeler angle and posture. Keep her low elongated silhouette and violet shell distinct, with soft watercolor granulation and fine colored-pencil detail.",
+      "reference_images": []
+    }
+  ],
+  "scenes": [
+    {
+      "number": 1,
+      "id": "scene-01",
+      "character_ids": [
+        "char-dodam"
+      ],
+      "description_kr": "풀밭 가장자리의 아침 산책길에 안개가 낮게 깔리고, 도담은 파란 주머니를 두 손으로 감싸 쥔다.",
+      "dialogue": [
+        "오늘은 꽃잎 길로 가 볼까?",
+        "어, 산이 하얗게 숨었네."
+      ],
+      "page_text_kr": "안개가 풀밭 위에 이불처럼 내려앉았어요. 도담은 파란 주머니를 꼭 쥐고 아침 길을 나섰어요.",
+      "image_prompt_en": "Wide eye-level view of a meadow at dawn, Dodam walks with both paws around the strap of his blue satchel as low fog rolls over wet clover, curious expression, pale amber rim light, quiet curiosity. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "안개가 낮게 흐르는 새벽 풀밭을 눈높이의 넓은 구도로 봅니다. 도담은 파란 주머니 끈을 두 손으로 잡고 젖은 토끼풀 사이를 걷습니다. 연한 호박빛 가장자리와 호기심 어린 표정이 잔잔한 출발을 보여 줍니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-01.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-01",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "image_asset_id": "asset-scene-01",
+      "image_path": "images/scene-01.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": null,
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 2,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 3,
+          "rect": {
+            "x": 0.15,
+            "y": 0.25,
+            "width": 0.7,
+            "height": 0.48
+          }
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "number": 2,
+      "id": "scene-02",
+      "character_ids": [
+        "char-dodam",
+        "char-sol"
+      ],
+      "description_kr": "커다란 토끼풀 잎 아래에서 연두색 달팽이가 고개를 빼꼼 내밀고 도담이 몸을 낮춘다.",
+      "dialogue": [
+        "저기요, 물돌집은 어디예요?",
+        "같이 찾아보자. 나는 도담이야."
+      ],
+      "page_text_kr": "커다란 잎 밑에서 작은 목소리가 들렸어요. 도담이 몸을 낮추자 달팽이가 조심스럽게 고개를 내밀었어요.",
+      "image_prompt_en": "Ground-level close-up beneath a broad clover leaf, frightened snail Sol peeks out while Dodam kneels at a polite distance with a reassuring expression, cool diffused light, dew on the leaf edge, tender first meeting. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Sol has a pale leaf-green body, dusty lavender spiral shell and two rounded feelers. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "큰 토끼풀 잎 아래를 지면 가까이서 봅니다. 겁이 난 솔이 빼꼼 고개를 내밀고, 도담은 편안한 거리를 두고 앉아 안심시키는 표정을 짓습니다. 푸른 확산광과 잎 끝 이슬이 첫 만남을 감쌉니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 솔은 연두색 몸과 라벤더 나선 껍데기, 둥근 더듬이 두 개가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-02.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-02",
+      "page_numbers": [
+        4,
+        5
+      ],
+      "image_asset_id": "asset-scene-02",
+      "image_path": "images/scene-02.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": null,
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 4,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 5,
+          "rect": {
+            "x": 0.15,
+            "y": 0.25,
+            "width": 0.7,
+            "height": 0.48
+          }
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "number": 3,
+      "id": "scene-03",
+      "character_ids": [
+        "char-dodam",
+        "char-sol"
+      ],
+      "description_kr": "도담이 굽은 길 앞쪽에서 돌아보고, 솔은 먼 뒤편에서 가는 길을 바라본다.",
+      "dialogue": [
+        "이쪽인 것 같아. 얼른 가자!",
+        "도담아, 난 그렇게 빨리 못 가."
+      ],
+      "page_text_kr": "도담이 앞서 뛰어가 보니 길이 두 갈래였어요. 돌아보니 솔은 아직 저만큼 뒤에 있었어요.",
+      "image_prompt_en": "Angled wide view of a fork in the meadow path, Dodam looks back from the fork and Sol is still far behind on the winding path, silver mist softens the distance, gently comic surprise. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Sol has a pale leaf-green body, dusty lavender spiral shell and two rounded feelers. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "굽은 길이 갈라지는 모습을 비스듬하게 넓게 보여 줍니다. 갈림길까지 간 도담이 돌아보면 솔은 굽이 뒤에 있습니다. 은빛 안개가 거리를 부드럽게 만들고 도담의 놀란 표정이 가볍게 웃음을 줍니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 솔은 연두색 몸과 라벤더 나선 껍데기, 둥근 더듬이 두 개가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-03.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-03",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "image_asset_id": "asset-scene-03",
+      "image_path": "images/scene-03.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": null,
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 6,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 7,
+          "rect": {
+            "x": 0.15,
+            "y": 0.25,
+            "width": 0.7,
+            "height": 0.48
+          }
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "number": 4,
+      "id": "scene-04",
+      "character_ids": [
+        "char-dodam",
+        "char-sol"
+      ],
+      "description_kr": "도담이 솔 옆으로 돌아와 보폭을 줄이고, 둘이 나란히 물방울을 피해 걷는다.",
+      "dialogue": [
+        "이번엔 네 옆에서 갈게.",
+        "응. 여기 물방울은 조심해."
+      ],
+      "page_text_kr": "도담은 발끝을 솔 옆에 맞췄어요. 한 걸음이 느려지자 물방울이 톡 떨어지는 소리도 들렸어요.",
+      "image_prompt_en": "Side-on medium shot with Dodam taking one tiny step level with Sol, clear droplets hang from moss, calm faces and softened shoulders, filtered light, growing trust. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Sol has a pale leaf-green body, dusty lavender spiral shell and two rounded feelers. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "측면 중간 거리에서 도담이 솔과 같은 줄에 서서 조그만 걸음을 내딛습니다. 이끼에 맑은 물방울이 달려 있고 두 인물의 표정과 어깨가 한결 편안합니다. 걸러진 빛이 서로 믿기 시작한 순간을 비춥니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 솔은 연두색 몸과 라벤더 나선 껍데기, 둥근 더듬이 두 개가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-04.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-04",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "image_asset_id": "asset-scene-04",
+      "image_path": "images/scene-04.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": null,
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 8,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 9,
+          "rect": {
+            "x": 0.15,
+            "y": 0.25,
+            "width": 0.7,
+            "height": 0.48
+          }
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "number": 5,
+      "id": "scene-05",
+      "character_ids": [
+        "char-dodam",
+        "char-sol"
+      ],
+      "description_kr": "길 위에 멈춰 선 둘이 안개 너머 소리가 들리는 쪽으로 귀와 고개를 기울인다.",
+      "dialogue": [
+        "물돌집 옆에는 이런 소리가 나.",
+        "그럼 이번엔 네가 길을 알려 줘."
+      ],
+      "page_text_kr": "솔이 고개를 기울였어요. 저쪽에서 물이 돌을 두드리는 소리가 똑똑 울렸어요.",
+      "image_prompt_en": "Quiet medium close-up of the two friends pausing and listening, both faces turn toward a muffled stream behind the mist, cool light, suspense without fear, delicate dew in foreground. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Sol has a pale leaf-green body, dusty lavender spiral shell and two rounded feelers. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "두 친구를 중간 거리보다 조금 가까이서 봅니다. 안개 너머 얕은 물소리를 듣고 고개를 한쪽으로 기울입니다. 차분한 빛과 앞쪽 이슬로 무섭지 않은 긴장감을 표현합니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 솔은 연두색 몸과 라벤더 나선 껍데기, 둥근 더듬이 두 개가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-05.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-05",
+      "page_numbers": [
+        10,
+        11
+      ],
+      "image_asset_id": "asset-scene-05",
+      "image_path": "images/scene-05.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": null,
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 10,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 11,
+          "rect": {
+            "x": 0.15,
+            "y": 0.25,
+            "width": 0.7,
+            "height": 0.48
+          }
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "number": 6,
+      "id": "scene-06",
+      "character_ids": [
+        "char-dodam",
+        "char-sol"
+      ],
+      "description_kr": "솔이 작은 납작돌 위로 앞장서고, 도담이 뒤에서 조용히 따라간다.",
+      "dialogue": [
+        "소리가 이쪽에서 더 크게 들려.",
+        "응, 솔아. 네 뒤에 있어."
+      ],
+      "page_text_kr": "이번에는 솔이 먼저 움직였어요. 도담은 솔의 길이 어디로 이어지나 조용히 따라갔어요.",
+      "image_prompt_en": "Overhead view of Sol leading over flat pebbles toward a narrow stream with Dodam following a pace behind, brightening fog and soft shadows, quiet confidence. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Sol has a pale leaf-green body, dusty lavender spiral shell and two rounded feelers. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "위에서 내려다보는 구도입니다. 솔이 납작돌을 지나 좁은 물길 쪽으로 먼저 가고 도담이 한 걸음 뒤를 따릅니다. 밝아지는 안개와 부드러운 그림자로 솔의 자신감을 드러냅니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 솔은 연두색 몸과 라벤더 나선 껍데기, 둥근 더듬이 두 개가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-06.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-06",
+      "page_numbers": [
+        12,
+        13
+      ],
+      "image_asset_id": "asset-scene-06",
+      "image_path": "images/scene-06.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": null,
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 12,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 13,
+          "rect": {
+            "x": 0.15,
+            "y": 0.25,
+            "width": 0.7,
+            "height": 0.48
+          }
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "number": 7,
+      "id": "scene-07",
+      "character_ids": [
+        "char-dodam",
+        "char-sol"
+      ],
+      "description_kr": "흐르는 물 너머로 하얀 돌 세 개가 나타나고, 솔의 더듬이와 도담의 눈이 함께 활짝 열린다.",
+      "dialogue": [
+        "저기 돌 세 개! 우리 집이야.",
+        "솔아, 네가 알아냈구나."
+      ],
+      "page_text_kr": "안개가 조금씩 옅어졌어요. 물가에 놓인 하얀 돌 세 개를 보자 솔이 반갑게 더듬이를 들었어요.",
+      "image_prompt_en": "Wide low-angle reveal of three chalk-white stones beside a clear trickling stream, Sol lifts both feelers and Dodam smiles, thin fog parts in a beam of morning light, quiet elation. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Sol has a pale leaf-green body, dusty lavender spiral shell and two rounded feelers. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "낮은 위치에서 맑은 물길 옆 흰 돌 세 개를 넓게 보여 줍니다. 솔은 두 더듬이를 들고 도담은 웃어요. 아침빛에 얇은 안개가 갈라지고 작은 기쁨이 번집니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 솔은 연두색 몸과 라벤더 나선 껍데기, 둥근 더듬이 두 개가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-07.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-07",
+      "page_numbers": [
+        14,
+        15
+      ],
+      "image_asset_id": "asset-scene-07",
+      "image_path": "images/scene-07.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": null,
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 14,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 15,
+          "rect": {
+            "x": 0.15,
+            "y": 0.25,
+            "width": 0.7,
+            "height": 0.48
+          }
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "number": 8,
+      "id": "scene-08",
+      "character_ids": [
+        "char-dodam",
+        "char-sol"
+      ],
+      "description_kr": "돌 사이 작은 집 입구로 솔이 들어가고, 도담은 물가 쪽을 바라보며 한 손을 흔든다.",
+      "dialogue": [
+        "도담아, 여기까지 와 줘서 고마워.",
+        "나도 고마워. 네가 물소리를 들었잖아."
+      ],
+      "page_text_kr": "솔의 집은 돌 사이의 조그만 틈이었어요. 둘은 물소리가 잦아들 때까지 인사를 나눴어요.",
+      "image_prompt_en": "Medium shot at a small shelter between stones, Sol rests at the entrance and Dodam waves one paw beside the brook, warmer reflected light and an affectionate goodbye. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Sol has a pale leaf-green body, dusty lavender spiral shell and two rounded feelers. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "돌 사이 작은 집 입구를 중간 거리에서 봅니다. 솔은 입구에 쉬고 도담은 물가에서 한 손을 흔듭니다. 따뜻해진 반사광으로 다정한 인사를 그립니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 솔은 연두색 몸과 라벤더 나선 껍데기, 둥근 더듬이 두 개가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-08.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-08",
+      "page_numbers": [
+        16,
+        17
+      ],
+      "image_asset_id": "asset-scene-08",
+      "image_path": "images/scene-08.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": null,
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 16,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 17,
+          "rect": {
+            "x": 0.15,
+            "y": 0.25,
+            "width": 0.7,
+            "height": 0.48
+          }
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "number": 9,
+      "id": "scene-09",
+      "character_ids": [
+        "char-dodam"
+      ],
+      "description_kr": "해가 비친 길을 도담이 천천히 걸으며 이끼에서 뻗은 작은 새순을 들여다본다.",
+      "dialogue": [
+        "어라, 올 때는 이걸 못 봤네.",
+        "여기에도 작은 길이 있었구나."
+      ],
+      "page_text_kr": "돌아오는 길에 도담은 이끼 사이로 올라온 연한 새순을 봤어요. 아침에는 뛰어가느라 보지 못한 새순이었어요.",
+      "image_prompt_en": "Small ground-level close-up of Dodam studying a tender sprout in the moss on the return path, his blue satchel visible at the edge, golden speckled light, quiet wonder. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "돌아오는 길에서 도담이 이끼의 연한 새순을 바라봅니다. 낮고 가까운 구도에 파란 주머니도 살짝 보입니다. 금빛 얼룩이 조용한 놀라움을 드러냅니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-09.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-09",
+      "page_numbers": [
+        18,
+        19
+      ],
+      "image_asset_id": "asset-scene-09",
+      "image_path": "images/scene-09.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": null,
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 18,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 19,
+          "rect": {
+            "x": 0.15,
+            "y": 0.25,
+            "width": 0.7,
+            "height": 0.48
+          }
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "number": 10,
+      "id": "scene-10",
+      "character_ids": [
+        "char-dodam",
+        "char-sol"
+      ],
+      "description_kr": "도담과 솔이 다음 날 꽃잎 길에서 다시 만나 느린 걸음을 나란히 이어 간다.",
+      "dialogue": [
+        "오늘은 처음부터 같이 갈래?",
+        "좋아. 작은 것들도 구경하면서."
+      ],
+      "page_text_kr": "다음 날, 둘은 꽃잎 길에서 다시 만났어요. 도담은 솔 옆에 발을 나란히 놓고 천천히 걸었어요.",
+      "image_prompt_en": "Long rear view of Dodam and Sol setting off together along a petal-strewn meadow path the next morning, two figures kept clear and distinct, soft amber daylight, gentle closing rhythm. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Sol has a pale leaf-green body, dusty lavender spiral shell and two rounded feelers. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "다음 날 아침 꽃잎이 흩어진 초원 길을 나란히 떠나는 두 친구의 뒷모습을 멀리서 보여 줍니다. 실루엣을 분명히 구분하고 부드러운 호박빛으로 이야기의 걸음을 마무리합니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 솔은 연두색 몸과 라벤더 나선 껍데기, 둥근 더듬이 두 개가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-10.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-10",
+      "page_numbers": [
+        20,
+        21
+      ],
+      "image_asset_id": "asset-scene-10",
+      "image_path": "images/scene-10.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": null,
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 20,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 21,
+          "rect": {
+            "x": 0.15,
+            "y": 0.25,
+            "width": 0.7,
+            "height": 0.48
+          }
+        }
+      ],
+      "status": "pending"
+    }
+  ],
+  "execution_mode": "A",
+  "orientation": "portrait",
+  "layout_mode": 1,
+  "art_direction": {
+    "technique": "수채화와 색연필",
+    "palette": [
+      "#899C74",
+      "#E8EBE5",
+      "#C58C62",
+      "#3556A3",
+      "#A59AC5"
+    ],
+    "lighting_kr": "푸른 새벽에서 따뜻한 아침 사광으로 변한다.",
+    "texture_kr": "종이 결 위에 맑은 물감층과 가는 색연필선을 쌓는다.",
+    "world_kr": "작은 풀잎 하나도 풍경이 되는 이끼 초원",
+    "character_expression_kr": "가까운 구도에서 눈과 더듬이 기울기로 표현",
+    "emotion_kr": "호기심에서 조심스러움, 차분함과 안도로 변화",
+    "camera_kr": "지면 높이, 측면, 위에서 보기와 넓은 전경을 섞는다.",
+    "motifs_kr": [
+      "물방울",
+      "하얀 돌 세 개",
+      "파란 천 주머니"
+    ]
+  },
+  "typography": {
+    "family": "본고딕",
+    "size_pt": 17,
+    "color": "#243329",
+    "alignment": "left"
+  },
+  "print": {
+    "target_ppi": 300,
+    "bleed_mm": null,
+    "safe_margin_mm": null,
+    "gutter_mm": null
+  },
+  "counts": {
+    "character_reference_images": 1,
+    "cover_images": 0,
+    "scene_images": 10,
+    "back_cover_images": 0,
+    "total_images": 11,
+    "existing_images": 0,
+    "body_pages": 20,
+    "total_pages": 21,
+    "spreads": 10
+  },
+  "images": [
+    {
+      "id": "asset-ref-dodam",
+      "kind": "character",
+      "linked_id": "char-dodam",
+      "path": "characters/character-01.png",
+      "status": "pending",
+      "existing": false,
+      "pixel_width": null,
+      "pixel_height": null,
+      "actual_ratio": null
+    },
+    {
+      "id": "asset-scene-01",
+      "kind": "scene",
+      "linked_id": "scene-01",
+      "path": "images/scene-01.png",
+      "status": "pending",
+      "existing": false,
+      "pixel_width": null,
+      "pixel_height": null,
+      "actual_ratio": null
+    },
+    {
+      "id": "asset-scene-02",
+      "kind": "scene",
+      "linked_id": "scene-02",
+      "path": "images/scene-02.png",
+      "status": "pending",
+      "existing": false,
+      "pixel_width": null,
+      "pixel_height": null,
+      "actual_ratio": null
+    },
+    {
+      "id": "asset-scene-03",
+      "kind": "scene",
+      "linked_id": "scene-03",
+      "path": "images/scene-03.png",
+      "status": "pending",
+      "existing": false,
+      "pixel_width": null,
+      "pixel_height": null,
+      "actual_ratio": null
+    },
+    {
+      "id": "asset-scene-04",
+      "kind": "scene",
+      "linked_id": "scene-04",
+      "path": "images/scene-04.png",
+      "status": "pending",
+      "existing": false,
+      "pixel_width": null,
+      "pixel_height": null,
+      "actual_ratio": null
+    },
+    {
+      "id": "asset-scene-05",
+      "kind": "scene",
+      "linked_id": "scene-05",
+      "path": "images/scene-05.png",
+      "status": "pending",
+      "existing": false,
+      "pixel_width": null,
+      "pixel_height": null,
+      "actual_ratio": null
+    },
+    {
+      "id": "asset-scene-06",
+      "kind": "scene",
+      "linked_id": "scene-06",
+      "path": "images/scene-06.png",
+      "status": "pending",
+      "existing": false,
+      "pixel_width": null,
+      "pixel_height": null,
+      "actual_ratio": null
+    },
+    {
+      "id": "asset-scene-07",
+      "kind": "scene",
+      "linked_id": "scene-07",
+      "path": "images/scene-07.png",
+      "status": "pending",
+      "existing": false,
+      "pixel_width": null,
+      "pixel_height": null,
+      "actual_ratio": null
+    },
+    {
+      "id": "asset-scene-08",
+      "kind": "scene",
+      "linked_id": "scene-08",
+      "path": "images/scene-08.png",
+      "status": "pending",
+      "existing": false,
+      "pixel_width": null,
+      "pixel_height": null,
+      "actual_ratio": null
+    },
+    {
+      "id": "asset-scene-09",
+      "kind": "scene",
+      "linked_id": "scene-09",
+      "path": "images/scene-09.png",
+      "status": "pending",
+      "existing": false,
+      "pixel_width": null,
+      "pixel_height": null,
+      "actual_ratio": null
+    },
+    {
+      "id": "asset-scene-10",
+      "kind": "scene",
+      "linked_id": "scene-10",
+      "path": "images/scene-10.png",
+      "status": "pending",
+      "existing": false,
+      "pixel_width": null,
+      "pixel_height": null,
+      "actual_ratio": null
+    }
+  ],
+  "page_map_path": "layout/page-map.json",
+  "editorial_style": {
+    "title_font": "본고딕",
+    "body_font": "본고딕",
+    "body_size_pt": 17,
+    "body_color": "#243329",
+    "page_background": "#FFF7E7",
+    "line_spacing": 1.5,
+    "alignment": "left",
+    "show_page_numbers": false
+  }
+}

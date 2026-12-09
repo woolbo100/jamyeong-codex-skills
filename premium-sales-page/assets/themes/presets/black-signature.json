@@ -1,0 +1,33 @@
+{
+  "name": "BLACK SIGNATURE",
+  "style": "luxury",
+  "colors": {
+    "primary": "#101010",
+    "secondary": "#211C17",
+    "accent": "#E5C084",
+    "background": "#F2E9D9",
+    "text": "#272018",
+    "highlight": "#725128"
+  },
+  "art": {
+    "layout": "cinematic",
+    "typography": "display-serif",
+    "visual": "studio",
+    "layouts": {
+      "hero": "cinematic",
+      "gallery": "showcase",
+      "mockup": "layering",
+      "process": "swiss",
+      "bundle": "minimal-space"
+    }
+  },
+  "tones": {
+    "brown": {
+      "text": "#F4E7D1"
+    },
+    "ink": {
+      "text": "#FCF4E5"
+    }
+  },
+  "decoration": "line"
+}

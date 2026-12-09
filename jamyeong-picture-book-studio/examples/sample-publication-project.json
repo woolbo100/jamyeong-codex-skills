@@ -1,0 +1,449 @@
+{
+  "schema_version": "0.4",
+  "project_id": "book-fog-friends",
+  "title": "안개 속 한 걸음",
+  "subtitle": "도담과 솔이 나란히 찾은 길",
+  "age_group": "5~7세",
+  "author": null,
+  "scene_count": 3,
+  "book_format": {
+    "name": "A4 세로형",
+    "width": 210,
+    "height": 297,
+    "unit": "mm"
+  },
+  "image_aspect_ratio": "210:297",
+  "story_summary": [
+    "도담은 안개가 내려앉은 초원으로 아침 산책을 나갔어요.",
+    "토끼풀 잎 밑에서 길을 잃은 달팽이 솔이 도담을 불렀어요.",
+    "솔은 물돌집이라는 곳에 돌아가고 싶었어요.",
+    "도담은 솔을 돕고 싶어 갈림길까지 먼저 달렸어요.",
+    "하지만 돌아보니 솔은 아직 저만큼 뒤에 있었어요.",
+    "도담은 솔 옆으로 되돌아가 걸음을 맞췄어요.",
+    "둘이 잠시 멈추자 안개 너머로 물이 돌을 두드리는 소리가 들렸어요.",
+    "솔은 그 소리를 기억하고 가까워지는 쪽으로 앞장섰어요.",
+    "물가에 흰 돌 세 개가 나타났고 솔은 그 사이에서 자기 집을 찾았어요.",
+    "도담은 솔의 집 앞에서 헤어지기 아쉬운 인사를 했어요.",
+    "돌아오는 길에 도담은 아침에 지나쳤던 새순을 발견했어요.",
+    "다음 날 두 친구는 작은 것들을 함께 바라보며 천천히 걸었어요."
+  ],
+  "style": {
+    "mood": "가만히 귀 기울일 때 생기는 다정함과 작은 호기심",
+    "background_style": "진주빛 안개가 낀 이끼 초원, 토끼풀, 잔잔한 물길과 하얀 돌 세 개",
+    "illustration_style": "종이 결이 보이는 수채화와 가는 색연필 선, 이끼색과 부드러운 호박빛"
+  },
+  "characters": [
+    {
+      "id": "char-dodam",
+      "name": "도담",
+      "role": "protagonist",
+      "personality_kr": "재빠르고 호기심 많으며 친구 곁에 머무는 법을 배운다.",
+      "appearance_kr": "동그란 밤색 고슴도치, 아이보리색 얼굴과 배, 진한 눈, 둥근 짧은 팔다리, 파란 천 주머니.",
+      "prompt_en": "Dodam, a small round young hedgehog with tapered chestnut spines, ivory face and belly, dark bead eyes, short rounded limbs, tiny charcoal nose and a cobalt-blue cloth satchel across his chest. His eager expression softens when he listens. Keep a low, round silhouette, visible blue cloth strap, warm matte fur, and tactile watercolor and colored-pencil rendering.",
+      "reference_images": [
+        "characters/character-01.png"
+      ]
+    },
+    {
+      "id": "char-sol",
+      "name": "솔",
+      "role": "supporting",
+      "personality_kr": "처음에는 겁이 나지만 소리를 주의 깊게 듣고 차근차근 길을 찾는다.",
+      "appearance_kr": "연한 연두색 몸, 라벤더색 나선 껍데기, 둥근 끝의 가는 더듬이 두 개.",
+      "prompt_en": "Sol, a tiny pale leaf-green snail with two slim feelers rounded at their tips and a smooth dusty lavender shell with one clearly visible spiral. Show gentle cautious attention through feeler angle and posture. Keep her low elongated silhouette and violet shell distinct, with soft watercolor granulation and fine colored-pencil detail.",
+      "reference_images": []
+    }
+  ],
+  "scenes": [
+    {
+      "number": 1,
+      "id": "scene-01",
+      "character_ids": [
+        "char-dodam"
+      ],
+      "description_kr": "풀밭 가장자리의 아침 산책길에 안개가 낮게 깔리고, 도담은 파란 주머니를 두 손으로 감싸 쥔다.",
+      "dialogue": [
+        "오늘은 꽃잎 길로 가 볼까?",
+        "어, 산이 하얗게 숨었네."
+      ],
+      "page_text_kr": "안개가 풀밭 위에 이불처럼 내려앉았어요. 도담은 파란 주머니를 꼭 쥐고 아침 길을 나섰어요.",
+      "image_prompt_en": "Wide eye-level view of a meadow at dawn, Dodam walks with both paws around the strap of his blue satchel as low fog rolls over wet clover, curious expression, pale amber rim light, quiet curiosity. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "안개가 낮게 흐르는 새벽 풀밭을 눈높이의 넓은 구도로 봅니다. 도담은 파란 주머니 끈을 두 손으로 잡고 젖은 토끼풀 사이를 걷습니다. 연한 호박빛 가장자리와 호기심 어린 표정이 잔잔한 출발을 보여 줍니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-01.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-01",
+      "page_numbers": [
+        4,
+        5
+      ],
+      "image_asset_id": "asset-scene-01",
+      "image_path": "images/scene-01.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": "1055:1491",
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 4,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 5,
+          "rect": {
+            "x": 0.135,
+            "y": 0.328,
+            "width": 0.73,
+            "height": 0.42
+          }
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "number": 2,
+      "id": "scene-02",
+      "character_ids": [
+        "char-dodam",
+        "char-sol"
+      ],
+      "description_kr": "커다란 토끼풀 잎 아래에서 연두색 달팽이가 고개를 빼꼼 내밀고 도담이 몸을 낮춘다.",
+      "dialogue": [
+        "저기요, 물돌집은 어디예요?",
+        "같이 찾아보자. 나는 도담이야."
+      ],
+      "page_text_kr": "커다란 잎 밑에서 작은 목소리가 들렸어요. 도담이 몸을 낮추자 달팽이가 조심스럽게 고개를 내밀었어요.",
+      "image_prompt_en": "Ground-level close-up beneath a broad clover leaf, frightened snail Sol peeks out while Dodam kneels at a polite distance with a reassuring expression, cool diffused light, dew on the leaf edge, tender first meeting. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Sol has a pale leaf-green body, dusty lavender spiral shell and two rounded feelers. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "큰 토끼풀 잎 아래를 지면 가까이서 봅니다. 겁이 난 솔이 빼꼼 고개를 내밀고, 도담은 편안한 거리를 두고 앉아 안심시키는 표정을 짓습니다. 푸른 확산광과 잎 끝 이슬이 첫 만남을 감쌉니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 솔은 연두색 몸과 라벤더 나선 껍데기, 둥근 더듬이 두 개가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-02.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-02",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "image_asset_id": "asset-scene-02",
+      "image_path": "images/scene-02.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": "1055:1491",
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 6,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 7,
+          "rect": {
+            "x": 0.135,
+            "y": 0.295,
+            "width": 0.73,
+            "height": 0.42
+          }
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "number": 3,
+      "id": "scene-03",
+      "character_ids": [
+        "char-dodam",
+        "char-sol"
+      ],
+      "description_kr": "도담이 굽은 길 앞쪽에서 돌아보고, 솔은 먼 뒤편에서 가는 길을 바라본다.",
+      "dialogue": [
+        "이쪽인 것 같아. 얼른 가자!",
+        "도담아, 난 그렇게 빨리 못 가."
+      ],
+      "page_text_kr": "도담이 앞서 뛰어가 보니 길이 두 갈래였어요. 돌아보니 솔은 아직 저만큼 뒤에 있었어요.",
+      "image_prompt_en": "Angled wide view of a fork in the meadow path, Dodam looks back from the fork and Sol is still far behind on the winding path, silver mist softens the distance, gently comic surprise. Dodam has round chestnut spines, ivory face and belly, dark eyes and a cobalt-blue cloth satchel. Sol has a pale leaf-green body, dusty lavender spiral shell and two rounded feelers. Watercolor washes with fine colored pencil on textured paper, moss greens and pearl fog, vertical A4 composition, protect all important figures from trim, no lettering, watermark, logo or speech bubbles.",
+      "image_prompt_kr": "굽은 길이 갈라지는 모습을 비스듬하게 넓게 보여 줍니다. 갈림길까지 간 도담이 돌아보면 솔은 굽이 뒤에 있습니다. 은빛 안개가 거리를 부드럽게 만들고 도담의 놀란 표정이 가볍게 웃음을 줍니다. 도담은 밤색 가시와 아이보리 얼굴·배, 진한 눈과 파란 천 주머니가 특징입니다. 솔은 연두색 몸과 라벤더 나선 껍데기, 둥근 더듬이 두 개가 특징입니다. 이끼색과 진주빛 안개를 질감 있는 종이에 수채와 색연필로 표현합니다. A4 세로 구도로 중요한 인물을 재단선에서 피하고 글자·말풍선·로고를 넣지 않습니다.",
+      "image_filename": "scene-03.png",
+      "text_safe_area": {
+        "position": "반대편 오른쪽 본문 페이지",
+        "composition_note_kr": "왼쪽 삽화에는 본문 여백을 강제하지 않고, 오른쪽 본문 페이지 안쪽 여백을 확보한다."
+      },
+      "layout_type": "TYPE 01",
+      "spread_id": "spread-03",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "image_asset_id": "asset-scene-03",
+      "image_path": "images/scene-03.png",
+      "image_ratio": "210:297",
+      "generated_image_ratio": "1055:1491",
+      "crop_anchor": "center",
+      "image_areas": [
+        {
+          "page_number": 8,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "text_areas": [
+        {
+          "page_number": 9,
+          "rect": {
+            "x": 0.135,
+            "y": 0.365,
+            "width": 0.73,
+            "height": 0.42
+          }
+        }
+      ],
+      "status": "reviewed"
+    }
+  ],
+  "execution_mode": "F",
+  "orientation": "portrait",
+  "layout_mode": 1,
+  "art_direction": {
+    "technique": "수채화와 색연필",
+    "palette": [
+      "#899C74",
+      "#E8EBE5",
+      "#C58C62",
+      "#3556A3",
+      "#A59AC5"
+    ],
+    "lighting_kr": "푸른 새벽에서 따뜻한 아침 사광으로 변한다.",
+    "texture_kr": "종이 결 위에 맑은 물감층과 가는 색연필선을 쌓는다.",
+    "world_kr": "작은 풀잎 하나도 풍경이 되는 이끼 초원",
+    "character_expression_kr": "가까운 구도에서 눈과 더듬이 기울기로 표현",
+    "emotion_kr": "호기심에서 조심스러움, 차분함과 안도로 변화",
+    "camera_kr": "지면 높이, 측면, 위에서 보기와 넓은 전경을 섞는다.",
+    "motifs_kr": [
+      "물방울",
+      "하얀 돌 세 개",
+      "파란 천 주머니"
+    ]
+  },
+  "typography": {
+    "family": "Nanum Square Round",
+    "size_pt": 26,
+    "color": "#283C32",
+    "alignment": "left"
+  },
+  "print": {
+    "target_ppi": 300,
+    "bleed_mm": null,
+    "safe_margin_mm": null,
+    "gutter_mm": null
+  },
+  "counts": {
+    "character_reference_images": 1,
+    "cover_images": 1,
+    "scene_images": 3,
+    "back_cover_images": 0,
+    "total_images": 8,
+    "existing_images": 8,
+    "body_pages": 6,
+    "total_pages": 10,
+    "spreads": 3,
+    "background_images": 3
+  },
+  "images": [
+    {
+      "id": "asset-ref-dodam",
+      "kind": "character",
+      "linked_id": "char-dodam",
+      "path": "characters/character-01.png",
+      "status": "approved",
+      "existing": true,
+      "pixel_width": 1055,
+      "pixel_height": 1491,
+      "actual_ratio": "1055:1491"
+    },
+    {
+      "id": "asset-scene-01",
+      "kind": "scene",
+      "linked_id": "scene-01",
+      "path": "images/scene-01.png",
+      "status": "reviewed",
+      "existing": true,
+      "pixel_width": 1055,
+      "pixel_height": 1491,
+      "actual_ratio": "1055:1491"
+    },
+    {
+      "id": "asset-scene-02",
+      "kind": "scene",
+      "linked_id": "scene-02",
+      "path": "images/scene-02.png",
+      "status": "reviewed",
+      "existing": true,
+      "pixel_width": 1055,
+      "pixel_height": 1491,
+      "actual_ratio": "1055:1491"
+    },
+    {
+      "id": "asset-scene-03",
+      "kind": "scene",
+      "linked_id": "scene-03",
+      "path": "images/scene-03.png",
+      "status": "reviewed",
+      "existing": true,
+      "pixel_width": 1055,
+      "pixel_height": 1491,
+      "actual_ratio": "1055:1491"
+    },
+    {
+      "id": "asset-cover-v04",
+      "kind": "cover",
+      "linked_id": "book-fog-friends",
+      "path": "images/cover-v04.png",
+      "status": "reviewed",
+      "existing": true,
+      "pixel_width": 1055,
+      "pixel_height": 1491,
+      "actual_ratio": "1055:1491"
+    },
+    {
+      "id": "asset-text-wash-05",
+      "kind": "background",
+      "linked_id": "scene-01",
+      "path": "images/text-wash-05.png",
+      "status": "reviewed",
+      "existing": true,
+      "pixel_width": 1055,
+      "pixel_height": 1491,
+      "actual_ratio": "1055:1491"
+    },
+    {
+      "id": "asset-text-wash-07",
+      "kind": "background",
+      "linked_id": "scene-02",
+      "path": "images/text-wash-07.png",
+      "status": "reviewed",
+      "existing": true,
+      "pixel_width": 1055,
+      "pixel_height": 1491,
+      "actual_ratio": "1055:1491"
+    },
+    {
+      "id": "asset-text-wash-09",
+      "kind": "background",
+      "linked_id": "scene-03",
+      "path": "images/text-wash-09.png",
+      "status": "reviewed",
+      "existing": true,
+      "pixel_width": 1055,
+      "pixel_height": 1491,
+      "actual_ratio": "1055:1491"
+    }
+  ],
+  "page_map_path": "layout/page-map.json",
+  "design_system": {
+    "palette": {
+      "main": "#263B32",
+      "secondary": "#75836D",
+      "highlights": [
+        "#D4B588",
+        "#B4A0BA"
+      ],
+      "paper": "#FBF5E8",
+      "ink": "#283C32"
+    },
+    "title_font": "Noto Serif KR",
+    "body_font": "Nanum Square Round",
+    "background_type": "watercolor_wash",
+    "background_style": "장면마다 다른 연한 수채 번짐과 종이 결. 5쪽은 저녁빛 클로버, 7쪽은 세이지빛 잎과 이슬, 9쪽은 연보랏빛 초롱꽃. 자연물을 페이지 바깥에서 안으로 흐리게 연결한다.",
+    "type_sizes_pt": {
+      "cover_title": 56,
+      "cover_subtitle": 20,
+      "half_title": 42,
+      "intro": 20,
+      "preschool_body": 28,
+      "child_body": 26,
+      "adult_body": 22,
+      "copyright": 11
+    },
+    "age_body_range_pt": {
+      "preschool": [
+        26,
+        32
+      ],
+      "child": [
+        22,
+        28
+      ],
+      "adult": [
+        18,
+        24
+      ]
+    },
+    "line_height": 1.6,
+    "paragraph_spacing_pt": 11,
+    "safe_margin_mm": 28,
+    "text_rules": "축약 없이 문장과 단어 경계에서 줄바꿈을 적용한다. 본문은 26pt, 1.6배 행간, 독립 글상자. 글 영역은 조용하게 두고 장면별 모티프는 하단에 배치.",
+    "asset_ids": [
+      "asset-text-wash-05",
+      "asset-text-wash-07",
+      "asset-text-wash-09"
+    ],
+    "show_page_numbers": false
+  },
+  "publication": {
+    "body_start_page": 4,
+    "back_cover": false,
+    "story_intro_kr": "안개가 내려앉은 풀밭에서 고슴도치 도담은 작은 목소리를 들어요. 길을 잃은 달팽이 솔의 목소리였어요. 낯선 길 위에서 두 친구는 서로의 걸음에 조금씩 귀를 기울여요.",
+    "credits": {
+      "author": null,
+      "writer": null,
+      "illustrator": null,
+      "publication_date": null,
+      "publisher": null,
+      "publisher_person": null,
+      "isbn": null,
+      "copyright": null,
+      "ai_disclosure": "삽화 제작에 생성형 AI를 활용했습니다.",
+      "other": null
+    },
+    "optional_pages": []
+  },
+  "scope": {
+    "source_project_id": "book-fog-friends",
+    "source_scene_count": 10,
+    "scene_ids": [
+      "scene-01",
+      "scene-02",
+      "scene-03"
+    ]
+  },
+  "editorial_style": {
+    "title_font": "Noto Serif KR",
+    "body_font": "Nanum Square Round",
+    "body_size_pt": 26,
+    "body_color": "#283C32",
+    "page_background": "#FBF5E8",
+    "line_spacing": 1.6,
+    "alignment": "left",
+    "show_page_numbers": false
+  }
+}

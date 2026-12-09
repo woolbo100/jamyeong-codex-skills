@@ -1,0 +1,72 @@
+{
+  "cinematic": {
+    "typography": {
+      "heading": "serif",
+      "body": "sans"
+    },
+    "texture": "plain",
+    "decoration": "frame",
+    "layout": "immersive",
+    "imageTreatment": "full-bleed"
+  },
+  "editorial": {
+    "typography": {
+      "heading": "serif",
+      "body": "sans"
+    },
+    "texture": "plain",
+    "decoration": "line",
+    "layout": "asymmetric",
+    "imageTreatment": "matte"
+  },
+  "minimal": {
+    "typography": {
+      "heading": "sans",
+      "body": "sans"
+    },
+    "texture": "plain",
+    "decoration": "none",
+    "layout": "centered",
+    "imageTreatment": "plain"
+  },
+  "luxury": {
+    "typography": {
+      "heading": "serif",
+      "body": "sans"
+    },
+    "texture": "paper",
+    "decoration": "frame",
+    "layout": "centered",
+    "imageTreatment": "matte"
+  },
+  "tech": {
+    "typography": {
+      "heading": "sans",
+      "body": "sans"
+    },
+    "texture": "grid",
+    "decoration": "line",
+    "layout": "asymmetric",
+    "imageTreatment": "outlined"
+  },
+  "emotional": {
+    "typography": {
+      "heading": "serif",
+      "body": "sans"
+    },
+    "texture": "paper",
+    "decoration": "none",
+    "layout": "centered",
+    "imageTreatment": "matte"
+  },
+  "natural": {
+    "typography": {
+      "heading": "serif",
+      "body": "sans"
+    },
+    "texture": "paper",
+    "decoration": "line",
+    "layout": "airy",
+    "imageTreatment": "organic"
+  }
+}

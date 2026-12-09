@@ -1,0 +1,43 @@
+{
+  "gradients": [
+    "linear",
+    "radial",
+    "mesh",
+    "aurora"
+  ],
+  "texture": [
+    "grain"
+  ],
+  "shapes": [
+    "slash",
+    "polygon",
+    "orbit",
+    "organic"
+  ],
+  "pattern": [
+    "grid",
+    "dots"
+  ],
+  "material": [
+    "chrome",
+    "glass"
+  ],
+  "depth": [
+    "layers"
+  ],
+  "typography": [
+    "outline"
+  ],
+  "mask": [
+    "angle",
+    "arch"
+  ],
+  "lighting": [
+    "flow",
+    "spotlight"
+  ],
+  "emphasis": [
+    "border",
+    "button"
+  ]
+}

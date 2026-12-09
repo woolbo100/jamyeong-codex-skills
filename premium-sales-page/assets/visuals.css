@@ -1,0 +1,10 @@
+/* Image placement leaves the original file intact. */
+.visual-window{display:block;width:100%;aspect-ratio:var(--visual-aspect);overflow:hidden}
+.visual-window>img{display:block;width:100%;height:100%;object-fit:var(--visual-fit);object-position:var(--visual-focus)}
+.visual-mask-rounded{border-radius:28px}
+.visual-mask-circle{clip-path:ellipse(50% 50%)}
+.visual-mask-soft-angle{clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
+.visual-full{margin:24px calc(-1 * var(--gutter)) 29px}
+.visual-full figcaption{padding-inline:var(--gutter)}
+.visual-contained{margin:21px 0 26px}
+

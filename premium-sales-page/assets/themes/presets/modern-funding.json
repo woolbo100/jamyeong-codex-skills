@@ -1,0 +1,22 @@
+{
+  "name": "MODERN FUNDING",
+  "style": "minimal",
+  "colors": {
+    "primary": "#153A91",
+    "secondary": "#102960",
+    "accent": "#AAC7FF",
+    "background": "#F6F9FF",
+    "text": "#132553",
+    "highlight": "#2351AA"
+  },
+  "art": {
+    "layout": "swiss",
+    "typography": "technical",
+    "visual": "paper",
+    "layouts": {
+      "hero": "editorial-split",
+      "gallery": "swiss",
+      "bundle": "swiss"
+    }
+  }
+}

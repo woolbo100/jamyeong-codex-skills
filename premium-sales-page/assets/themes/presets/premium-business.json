@@ -1,0 +1,23 @@
+{
+  "name": "PREMIUM BUSINESS",
+  "style": "editorial",
+  "colors": {
+    "primary": "#242222",
+    "secondary": "#32241F",
+    "accent": "#DDBA80",
+    "background": "#F3EBDD",
+    "text": "#30231E",
+    "highlight": "#775535"
+  },
+  "tones": {
+    "ivory": {
+      "background": "#FBF7EE"
+    },
+    "ink": {
+      "text": "#F6EAD7"
+    },
+    "brown": {
+      "text": "#FBEDD7"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "내부 검토용",
+  "verified": false,
+  "width": 1080,
+  "maxHeight": 4000,
+  "maxBytes": 8000000,
+  "maxFiles": 40,
+  "formats": [
+    "png",
+    "jpg",
+    "webp"
+  ],
+  "allowGif": false
+}

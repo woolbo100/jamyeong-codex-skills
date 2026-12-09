@@ -1,0 +1,677 @@
+{
+  "schema_version": "0.4",
+  "project_id": "book-fog-friends",
+  "total_pages": 10,
+  "body_pages": 6,
+  "spreads": 3,
+  "publication": {
+    "body_start_page": 4,
+    "back_cover": false
+  },
+  "pages": [
+    {
+      "number": 1,
+      "type": "cover",
+      "scene_id": null,
+      "side": "right",
+      "spread_id": null,
+      "background_color": "#F3E9DF",
+      "safe_area": {
+        "top": 0.09427609427609428,
+        "right": 0.13333333333333333,
+        "bottom": 0.09427609427609428,
+        "left": 0.13333333333333333
+      },
+      "image": null,
+      "text": null,
+      "source_page": null,
+      "layers": [
+        {
+          "kind": "image",
+          "role": "cover_art",
+          "asset_id": "asset-cover-v04",
+          "path": "images/cover-v04.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "opacity": 1,
+          "fit": "cover",
+          "focus": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        {
+          "kind": "text",
+          "role": "cover_title",
+          "text_kr": "안개 속 한 걸음",
+          "rect": {
+            "x": 0.1,
+            "y": 0.146,
+            "width": 0.8,
+            "height": 0.17
+          },
+          "typography": {
+            "family": "Noto Serif KR",
+            "size_pt": 56,
+            "color": "#283C32",
+            "alignment": "center",
+            "line_height": 1.1
+          }
+        },
+        {
+          "kind": "text",
+          "role": "cover_subtitle",
+          "text_kr": "도담과 솔이 나란히 찾은 길",
+          "rect": {
+            "x": 0.14,
+            "y": 0.275,
+            "width": 0.72,
+            "height": 0.07
+          },
+          "typography": {
+            "family": "Noto Sans KR",
+            "size_pt": 20,
+            "color": "#283C32",
+            "alignment": "center",
+            "line_height": 1.15
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "type": "story_intro",
+      "scene_id": null,
+      "side": "left",
+      "spread_id": null,
+      "background_color": "#FBF4E6",
+      "safe_area": {
+        "top": 0.09427609427609428,
+        "right": 0.13333333333333333,
+        "bottom": 0.09427609427609428,
+        "left": 0.13333333333333333
+      },
+      "image": null,
+      "text": null,
+      "source_page": null,
+      "layers": [
+        {
+          "kind": "shape",
+          "role": "intro_rule",
+          "color": "#9C9E84",
+          "geometry": "rectangle",
+          "opacity": 1,
+          "rect": {
+            "x": 0.15,
+            "y": 0.259,
+            "width": 0.09,
+            "height": 0.003
+          }
+        },
+        {
+          "kind": "text",
+          "role": "intro_heading",
+          "text_kr": "이야기 소개",
+          "rect": {
+            "x": 0.15,
+            "y": 0.16,
+            "width": 0.7,
+            "height": 0.06
+          },
+          "typography": {
+            "family": "Noto Serif KR",
+            "size_pt": 28,
+            "color": "#283C32",
+            "alignment": "left",
+            "line_height": 1.1
+          }
+        },
+        {
+          "kind": "text",
+          "role": "intro_copy",
+          "text_kr": "안개가 내려앉은 풀밭에서\n고슴도치 도담은 작은 목소리를 들어요.\n길을 잃은 달팽이 솔의 목소리였어요.\n낯선 길 위에서 두 친구는 서로의 걸음에\n조금씩 귀를 기울여요.",
+          "rect": {
+            "x": 0.15,
+            "y": 0.305,
+            "width": 0.71,
+            "height": 0.34
+          },
+          "typography": {
+            "family": "Noto Sans KR",
+            "size_pt": 20,
+            "color": "#283C32",
+            "alignment": "left",
+            "line_height": 1.6
+          }
+        },
+        {
+          "kind": "image",
+          "role": "intro_vignette",
+          "asset_id": "asset-scene-01",
+          "path": "images/scene-01.png",
+          "rect": {
+            "x": 0.15,
+            "y": 0.69,
+            "width": 0.7,
+            "height": 0.175
+          },
+          "opacity": 0.7,
+          "fit": "cover",
+          "focus": {
+            "x": 0.83,
+            "y": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "title",
+      "scene_id": null,
+      "side": "right",
+      "spread_id": null,
+      "background_color": "#F5F1E7",
+      "safe_area": {
+        "top": 0.09427609427609428,
+        "right": 0.13333333333333333,
+        "bottom": 0.09427609427609428,
+        "left": 0.13333333333333333
+      },
+      "image": null,
+      "text": null,
+      "source_page": null,
+      "layers": [
+        {
+          "kind": "shape",
+          "role": "title_rule",
+          "color": "#C0AA88",
+          "geometry": "rectangle",
+          "opacity": 1,
+          "rect": {
+            "x": 0.43,
+            "y": 0.48,
+            "width": 0.14,
+            "height": 0.002
+          }
+        },
+        {
+          "kind": "text",
+          "role": "half_title",
+          "text_kr": "안개 속 한 걸음",
+          "rect": {
+            "x": 0.12,
+            "y": 0.322,
+            "width": 0.76,
+            "height": 0.12
+          },
+          "typography": {
+            "family": "Noto Serif KR",
+            "size_pt": 42,
+            "color": "#283C32",
+            "alignment": "center",
+            "line_height": 1.1
+          }
+        },
+        {
+          "kind": "text",
+          "role": "half_subtitle",
+          "text_kr": "도담과 솔이 나란히 찾은 길",
+          "rect": {
+            "x": 0.15,
+            "y": 0.514,
+            "width": 0.7,
+            "height": 0.08
+          },
+          "typography": {
+            "family": "Noto Sans KR",
+            "size_pt": 20,
+            "color": "#283C32",
+            "alignment": "center",
+            "line_height": 1.15
+          }
+        },
+        {
+          "kind": "image",
+          "role": "title_vignette",
+          "asset_id": "asset-scene-02",
+          "path": "images/scene-02.png",
+          "rect": {
+            "x": 0.4,
+            "y": 0.645,
+            "width": 0.2,
+            "height": 0.13
+          },
+          "opacity": 0.76,
+          "fit": "cover",
+          "focus": {
+            "x": 0.85,
+            "y": 0.95
+          }
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "illustration",
+      "scene_id": "scene-01",
+      "side": "left",
+      "spread_id": "spread-01",
+      "background_color": "#F9F3E6",
+      "safe_area": {
+        "top": 0.09427609427609428,
+        "right": 0.13333333333333333,
+        "bottom": 0.09427609427609428,
+        "left": 0.13333333333333333
+      },
+      "image": {
+        "asset_id": "asset-scene-01",
+        "path": "images/scene-01.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "fit": "cover",
+        "crop": null
+      },
+      "text": null,
+      "source_page": 2,
+      "layers": [
+        {
+          "kind": "image",
+          "role": "scene_art",
+          "asset_id": "asset-scene-01",
+          "path": "images/scene-01.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "opacity": 1,
+          "fit": "cover",
+          "focus": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "text",
+      "scene_id": "scene-01",
+      "side": "right",
+      "spread_id": "spread-01",
+      "background_color": "#F9F3E6",
+      "safe_area": {
+        "top": 0.09427609427609428,
+        "right": 0.13333333333333333,
+        "bottom": 0.09427609427609428,
+        "left": 0.13333333333333333
+      },
+      "image": null,
+      "text": {
+        "text_kr": "안개가 풀밭 위에 이불처럼 내려앉았어요. 도담은 파란 주머니를 꼭 쥐고 아침 길을 나섰어요.",
+        "rect": {
+          "x": 0.135,
+          "y": 0.328,
+          "width": 0.73,
+          "height": 0.42
+        },
+        "typography": {
+          "family": "Nanum Square Round",
+          "size_pt": 26,
+          "color": "#283C32",
+          "alignment": "left"
+        }
+      },
+      "source_page": 3,
+      "layers": [
+        {
+          "kind": "image",
+          "role": "page_wash",
+          "asset_id": "asset-text-wash-05",
+          "path": "images/text-wash-05.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "opacity": 1,
+          "fit": "cover",
+          "focus": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        {
+          "kind": "text",
+          "role": "scene_manuscript",
+          "text_kr": "안개가 풀밭 위에 이불처럼\n내려앉았어요.\n\n도담은 파란 주머니를 꼭 쥐고\n아침 길을 나섰어요.",
+          "rect": {
+            "x": 0.135,
+            "y": 0.328,
+            "width": 0.73,
+            "height": 0.42
+          },
+          "typography": {
+            "family": "Nanum Square Round",
+            "size_pt": 26,
+            "color": "#283C32",
+            "alignment": "left",
+            "line_height": 1.6
+          }
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "type": "illustration",
+      "scene_id": "scene-02",
+      "side": "left",
+      "spread_id": "spread-02",
+      "background_color": "#EFF1E5",
+      "safe_area": {
+        "top": 0.09427609427609428,
+        "right": 0.13333333333333333,
+        "bottom": 0.09427609427609428,
+        "left": 0.13333333333333333
+      },
+      "image": {
+        "asset_id": "asset-scene-02",
+        "path": "images/scene-02.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "fit": "cover",
+        "crop": null
+      },
+      "text": null,
+      "source_page": 4,
+      "layers": [
+        {
+          "kind": "image",
+          "role": "scene_art",
+          "asset_id": "asset-scene-02",
+          "path": "images/scene-02.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "opacity": 1,
+          "fit": "cover",
+          "focus": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "type": "text",
+      "scene_id": "scene-02",
+      "side": "right",
+      "spread_id": "spread-02",
+      "background_color": "#EFF1E5",
+      "safe_area": {
+        "top": 0.09427609427609428,
+        "right": 0.13333333333333333,
+        "bottom": 0.09427609427609428,
+        "left": 0.13333333333333333
+      },
+      "image": null,
+      "text": {
+        "text_kr": "커다란 잎 밑에서 작은 목소리가 들렸어요. 도담이 몸을 낮추자 달팽이가 조심스럽게 고개를 내밀었어요.",
+        "rect": {
+          "x": 0.135,
+          "y": 0.295,
+          "width": 0.73,
+          "height": 0.42
+        },
+        "typography": {
+          "family": "Nanum Square Round",
+          "size_pt": 26,
+          "color": "#283C32",
+          "alignment": "left"
+        }
+      },
+      "source_page": 5,
+      "layers": [
+        {
+          "kind": "image",
+          "role": "page_wash",
+          "asset_id": "asset-text-wash-07",
+          "path": "images/text-wash-07.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "opacity": 1,
+          "fit": "cover",
+          "focus": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        {
+          "kind": "text",
+          "role": "scene_manuscript",
+          "text_kr": "커다란 잎 밑에서\n작은 목소리가 들렸어요.\n\n도담이 몸을 낮추자 달팽이가\n조심스럽게 고개를 내밀었어요.",
+          "rect": {
+            "x": 0.135,
+            "y": 0.295,
+            "width": 0.73,
+            "height": 0.42
+          },
+          "typography": {
+            "family": "Nanum Square Round",
+            "size_pt": 26,
+            "color": "#283C32",
+            "alignment": "left",
+            "line_height": 1.6
+          }
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "type": "illustration",
+      "scene_id": "scene-03",
+      "side": "left",
+      "spread_id": "spread-03",
+      "background_color": "#F4EEF2",
+      "safe_area": {
+        "top": 0.09427609427609428,
+        "right": 0.13333333333333333,
+        "bottom": 0.09427609427609428,
+        "left": 0.13333333333333333
+      },
+      "image": {
+        "asset_id": "asset-scene-03",
+        "path": "images/scene-03.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "fit": "cover",
+        "crop": null
+      },
+      "text": null,
+      "source_page": 6,
+      "layers": [
+        {
+          "kind": "image",
+          "role": "scene_art",
+          "asset_id": "asset-scene-03",
+          "path": "images/scene-03.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "opacity": 1,
+          "fit": "cover",
+          "focus": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "type": "text",
+      "scene_id": "scene-03",
+      "side": "right",
+      "spread_id": "spread-03",
+      "background_color": "#F4EEF2",
+      "safe_area": {
+        "top": 0.09427609427609428,
+        "right": 0.13333333333333333,
+        "bottom": 0.09427609427609428,
+        "left": 0.13333333333333333
+      },
+      "image": null,
+      "text": {
+        "text_kr": "도담이 앞서 뛰어가 보니 길이 두 갈래였어요. 돌아보니 솔은 아직 저만큼 뒤에 있었어요.",
+        "rect": {
+          "x": 0.135,
+          "y": 0.365,
+          "width": 0.73,
+          "height": 0.42
+        },
+        "typography": {
+          "family": "Nanum Square Round",
+          "size_pt": 26,
+          "color": "#283C32",
+          "alignment": "left"
+        }
+      },
+      "source_page": 7,
+      "layers": [
+        {
+          "kind": "image",
+          "role": "page_wash",
+          "asset_id": "asset-text-wash-09",
+          "path": "images/text-wash-09.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "opacity": 1,
+          "fit": "cover",
+          "focus": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        {
+          "kind": "text",
+          "role": "scene_manuscript",
+          "text_kr": "도담이 앞서 뛰어가 보니\n길이 두 갈래였어요.\n\n돌아보니 솔은 아직\n저만큼 뒤에 있었어요.",
+          "rect": {
+            "x": 0.135,
+            "y": 0.365,
+            "width": 0.73,
+            "height": 0.42
+          },
+          "typography": {
+            "family": "Nanum Square Round",
+            "size_pt": 26,
+            "color": "#283C32",
+            "alignment": "left",
+            "line_height": 1.6
+          }
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "type": "copyright",
+      "scene_id": null,
+      "side": "left",
+      "spread_id": null,
+      "background_color": "#F8F3E8",
+      "safe_area": {
+        "top": 0.09427609427609428,
+        "right": 0.13333333333333333,
+        "bottom": 0.09427609427609428,
+        "left": 0.13333333333333333
+      },
+      "image": null,
+      "text": null,
+      "source_page": null,
+      "layers": [
+        {
+          "kind": "text",
+          "role": "copyright_title",
+          "text_kr": "안개 속 한 걸음",
+          "rect": {
+            "x": 0.15,
+            "y": 0.66,
+            "width": 0.7,
+            "height": 0.055
+          },
+          "typography": {
+            "family": "Noto Serif KR",
+            "size_pt": 18,
+            "color": "#283C32",
+            "alignment": "left",
+            "line_height": 1.15
+          }
+        },
+        {
+          "kind": "shape",
+          "role": "copyright_rule",
+          "color": "#A9987C",
+          "geometry": "rectangle",
+          "opacity": 1,
+          "rect": {
+            "x": 0.15,
+            "y": 0.734,
+            "width": 0.7,
+            "height": 0.0015
+          }
+        },
+        {
+          "kind": "text",
+          "role": "ai_disclosure",
+          "text_kr": "삽화 제작에 생성형 AI를 활용했습니다.",
+          "rect": {
+            "x": 0.15,
+            "y": 0.775,
+            "width": 0.7,
+            "height": 0.065
+          },
+          "typography": {
+            "family": "Noto Sans KR",
+            "size_pt": 11,
+            "color": "#283C32",
+            "alignment": "left",
+            "line_height": 1.5
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "PREMIUM EDITORIAL",
+  "style": "editorial",
+  "colors": {
+    "primary": "#32231D",
+    "secondary": "#3D2C25",
+    "accent": "#D1A478",
+    "background": "#F4E9DB",
+    "text": "#34261D",
+    "highlight": "#744829"
+  },
+  "art": {
+    "layout": "collage",
+    "typography": "magazine",
+    "visual": "paper",
+    "layouts": {
+      "hero": "editorial-split",
+      "gallery": "collage",
+      "mockup": "collage",
+      "process": "minimal-space",
+      "bundle": "editorial-split"
+    }
+  },
+  "tones": {
+    "ink": {
+      "background": "#F4E9DB",
+      "text": "#34261D"
+    },
+    "ivory": {
+      "background": "#FCF6ED",
+      "text": "#34261D"
+    }
+  }
+}

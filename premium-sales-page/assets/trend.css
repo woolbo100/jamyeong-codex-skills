@@ -1,0 +1,35 @@
+/* Decorative treatments remain behind product imagery and outside the copy area. */
+.trend-stage{--trend-shape:transparent;--trend-light:color-mix(in srgb,var(--color-accent) 28%,transparent)}
+section[class*="trend-"] .campaign-stage{isolation:isolate}
+section[class*="trend-"] .campaign-stage::before,section[class*="trend-"] .campaign-stage::after{display:none}
+.trend-art{position:absolute;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.campaign-layout-cinematic.trend-material-glass .campaign-stage{margin-top:18px;padding-top:27px;min-height:380px}
+.campaign-layout-editorial-split.trend-texture-grain{grid-template-columns:minmax(0,1.28fr) minmax(0,.72fr);gap:14px}
+.campaign-layout-editorial-split.trend-texture-grain .hero-head h1{font-size:clamp(44px,6.9vw,52px)}
+.trend-art::before,.trend-art::after,.trend-shape,.trend-material{content:"";position:absolute;inset:0}
+.trend-shape,.trend-material{clip-path:var(--trend-clip,none)}
+.trend-gradients-linear .trend-art{background:linear-gradient(150deg,var(--surface) 5%,transparent 42%,var(--trend-light) 100%)}
+.trend-gradients-radial .trend-art{background:radial-gradient(ellipse at 76% 64%,var(--trend-light),transparent 64%)}
+.trend-gradients-mesh .trend-art{background:radial-gradient(ellipse at 18% 75%,var(--trend-light),transparent 55%),radial-gradient(ellipse at 68% 15%,color-mix(in srgb,var(--color-secondary) 60%,transparent),transparent 57%),radial-gradient(ellipse at 94% 90%,var(--trend-light),transparent 56%)}
+.trend-texture-grain .trend-art::after{background:url(grain.svg);opacity:.24}
+.trend-pattern-grid .trend-art::before{background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);background-size:34px 34px;opacity:.25}
+.trend-pattern-dots .trend-art::before{background-image:radial-gradient(circle,var(--mark) 1px,transparent 1.6px);background-size:21px 21px;opacity:.2}
+.trend-shapes-slash .trend-art{--trend-clip:polygon(0 84%,100% 32%,100% 51%,0 100%)}
+.trend-shapes-polygon .trend-art{--trend-clip:polygon(58% 9%,94% 25%,96% 65%,70% 94%,35% 70%)}
+.trend-shapes-slash .trend-shape,.trend-shapes-polygon .trend-shape{background:var(--mark);opacity:.64}
+.trend-shapes-orbit .trend-shape{inset:15% 9%;border:1px solid var(--mark);border-radius:50%;transform:rotate(-19deg)}
+.trend-material-chrome .trend-material{inset:12% 7% 13%;background:linear-gradient(145deg,var(--ink),var(--surface) 24%,var(--mark) 44%,var(--ink) 45%,var(--surface) 51%,var(--ink) 64%,var(--mark));opacity:.27;mask-image:radial-gradient(ellipse,transparent 58%,black 60%,black 67%,transparent 69%)}
+.trend-material-glass .trend-material{inset:16% 22% 18%;transform:skewX(-9deg);background:color-mix(in srgb,var(--well) 36%,transparent);border:1px solid color-mix(in srgb,var(--ink) 40%,transparent);backdrop-filter:blur(10px)}
+.trend-depth-layers .campaign-depth .book{filter:drop-shadow(13px 23px 18px #0007)}
+.trend-typography-outline .hero-head::before{content:"";position:absolute;inset:0 auto 0 -24px;width:10px;border:1px solid var(--mark);pointer-events:none}
+.trend-typography-outline .campaign-depth::after{content:"";position:absolute;inset:5% 8%;border:1px solid var(--rule);pointer-events:none}
+.trend-outline-letter{position:absolute;inset:auto 6% 2% auto;font:900 125px/1 var(--font-heading);color:transparent;-webkit-text-stroke:1px var(--mark);opacity:.65}
+.trend-mask-angle .visual-window{clip-path:polygon(0 9%,100% 0,100% 91%,0 100%)}
+.trend-mask-arch .visual-window{border-radius:48% 48% 0 0}
+.trend-emphasis-border .statement{border:1px solid var(--mark);padding:18px}
+.trend-emphasis-button .action{display:table;border:1px solid var(--mark);padding:14px 20px}
+.trend-gradients-aurora .trend-art{background:radial-gradient(ellipse at 96% 18%,color-mix(in srgb,var(--color-accent) 24%,transparent),transparent 52%),radial-gradient(ellipse at 80% 100%,color-mix(in srgb,var(--color-secondary) 55%,transparent),transparent 68%)}
+.trend-shapes-organic .trend-shape{inset:8% -19% -15% 65%;border:1px solid var(--rule);border-radius:60% 41% 62% 38%;transform:rotate(-28deg);background:color-mix(in srgb,var(--well) 33%,transparent)}
+.trend-light{position:absolute;inset:0;pointer-events:none}
+.trend-lighting-flow .trend-light{background:linear-gradient(119deg,transparent 54%,color-mix(in srgb,var(--mark) 18%,transparent) 68%,transparent 70%);opacity:.75}
+.trend-lighting-spotlight .trend-light{background:radial-gradient(ellipse at 86% 82%,color-mix(in srgb,var(--mark) 24%,transparent),transparent 47%)}

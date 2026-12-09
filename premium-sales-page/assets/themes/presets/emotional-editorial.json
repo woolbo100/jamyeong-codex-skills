@@ -1,0 +1,12 @@
+{
+  "name": "EMOTIONAL EDITORIAL",
+  "style": "emotional",
+  "colors": {
+    "primary": "#533044",
+    "secondary": "#63374C",
+    "accent": "#EFABC3",
+    "background": "#F7E7E4",
+    "text": "#3E2337",
+    "highlight": "#80405D"
+  }
+}

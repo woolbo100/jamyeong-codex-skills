@@ -1,0 +1,133 @@
+/* Campaign layouts compose with the shared section and theme tokens. */
+.variant-campaign,.variant-kinetic,.variant-bundle-stage{overflow:hidden}
+.campaign-stage{position:relative;isolation:isolate;margin-inline:calc(-1 * var(--gutter));min-height:380px;padding:30px 36px 24px}
+.campaign-stage .stage-photo{position:absolute;inset:0;height:100%;object-fit:cover;object-position:58% 57%;z-index:-2}
+.campaign-depth{position:relative;isolation:isolate;display:grid;place-items:center;min-height:350px}
+.campaign-depth .book-stage{min-height:0;overflow:visible;padding:0;background:transparent}
+.campaign-depth .book-stage:before,.campaign-depth .book-stage:after{display:none}
+.campaign-depth .book{min-height:0;width:242px;border-left:9px solid #ffffff20;box-shadow:18px 28px 39px #0008;transform:perspective(850px) rotateY(-18deg) rotateZ(-9deg)}
+.campaign-depth .book img{aspect-ratio: .72;object-fit:cover}
+.campaign-depth .book::after{width:16px;bottom:4px}
+.campaign-depth .stage-sheet{position:absolute;width:145px;aspect-ratio:.71;object-fit:cover;box-shadow:8px 20px 30px #0005;right:11%;top:12%;transform:rotate(13deg);z-index:-1}
+.campaign-depth .stage-sheet:nth-of-type(2){left:10%;right:auto;top:32%;transform:rotate(-17deg)}
+.campaign-stage .stage-caption{position:relative;margin:12px auto 1px;width:fit-content;max-width:100%;background:var(--surface);color:var(--ink);padding:5px 16px}
+
+.variant-campaign .hero-head,.variant-kinetic .hero-head{position:relative;z-index:2}
+.campaign-type-display-serif{--campaign-title:"Noto Serif KR","Malgun Gothic",serif;--campaign-size:78px;--campaign-weight:900;--campaign-track:-.062em}
+.campaign-type-display-sans{--campaign-title:"Noto Sans KR","Malgun Gothic",sans-serif;--campaign-size:91px;--campaign-weight:900;--campaign-track:-.078em}
+.campaign-type-magazine{--campaign-title:"Noto Serif KR","Malgun Gothic",serif;--campaign-size:74px;--campaign-weight:800;--campaign-track:-.045em}
+.campaign-type-technical{--campaign-title:"Noto Sans KR","Malgun Gothic",sans-serif;--campaign-size:71px;--campaign-weight:800;--campaign-track:-.057em}
+section[class*="campaign-type-"] h1{font-family:var(--font-heading);font-size:var(--custom-hero-size,var(--campaign-size));font-weight:var(--custom-heading-weight,var(--campaign-weight));line-height:1.1;letter-spacing:var(--campaign-track)}
+section[class*="campaign-type-"] h2{font-family:var(--font-heading);font-weight:var(--custom-heading-weight,var(--campaign-weight));letter-spacing:var(--campaign-track)}
+.campaign-visual-flat .stage-photo{display:none}
+.campaign-visual-flat .campaign-depth .book{transform:none}
+.campaign-visual-paper .campaign-stage{background:var(--well)}
+.campaign-visual-paper .stage-photo{display:none}
+.campaign-visual-paper .campaign-depth .book{box-shadow:22px 27px 38px color-mix(in srgb,var(--ink) 27%,transparent)}
+.campaign-visual-device .stage-photo{filter:grayscale(1);opacity:.36}
+.campaign-visual-studio .campaign-stage:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--surface) 0%,transparent 82%)}
+.campaign-layout-cinematic:is(.variant-campaign,.variant-kinetic){padding-top:82px;padding-bottom:0;background-image:none}
+.campaign-layout-cinematic .hero-head{text-align:left;border:0;padding:0}
+.campaign-layout-cinematic .hero-head .lede{max-width:470px}
+.campaign-layout-cinematic .campaign-stage{margin-top:-67px;padding-top:86px;min-height:440px}
+.campaign-layout-cinematic .campaign-depth{justify-items:end;padding-inline-end:55px}
+.campaign-layout-cinematic .campaign-depth .book{width:263px;transform:perspective(850px) rotateY(-19deg) rotateZ(-8deg)}
+.campaign-layout-cinematic .hero-head .kicker{border-top:1px solid var(--rule);width:fit-content;padding-top:14px}
+.campaign-layout-diagonal:is(.variant-campaign,.variant-kinetic){padding:48px 46px 0;background-image:none}
+.campaign-layout-diagonal .hero-head{border:0;padding:10px 0 0;text-align:left}
+.campaign-layout-diagonal .hero-head h1{line-height:1.03}
+.campaign-layout-diagonal .hero-head .kicker{color:var(--mark);border-bottom:3px solid var(--mark);padding-bottom:8px;width:fit-content}
+.campaign-layout-diagonal .campaign-stage{margin:15px -46px 0;min-height:355px}
+.campaign-layout-diagonal .campaign-stage:before{content:"";position:absolute;inset:8% -10% -22%;z-index:-1;background:var(--color-accent);clip-path:polygon(0 88%,100% 0,100% 100%,0 100%);opacity:.96}
+.campaign-layout-diagonal .campaign-depth .book{width:220px;transform:perspective(920px) rotateY(14deg) rotateZ(12deg)}
+.campaign-layout-editorial-split:is(.variant-campaign,.variant-kinetic){display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);align-items:center;gap:20px;padding:70px 44px;background-image:none}
+.campaign-layout-editorial-split .hero-head{border:0;text-align:left;padding:0}
+.campaign-layout-editorial-split .hero-head h1{font-size:clamp(47px,7.1vw,59px);line-height:1.19}
+.campaign-layout-editorial-split .hero-head .lede{max-width:295px}
+.campaign-layout-editorial-split .campaign-stage{margin:0;min-height:380px;padding:19px 8px 20px}
+.campaign-layout-editorial-split .campaign-depth .book{width:191px;transform:perspective(870px) rotateY(-12deg) rotateZ(-10deg)}
+.campaign-layout-type-led .hero-head{text-align:left;border-top:8px solid var(--mark);padding-top:20px}
+.campaign-layout-type-led:is(.variant-campaign,.variant-kinetic) .campaign-stage{height:300px;min-height:0;overflow:hidden}
+.campaign-layout-minimal-space{padding-block:106px}
+.campaign-layout-layering .campaign-depth .book{width:261px}
+.campaign-layout-layering .campaign-depth .stage-sheet{width:167px}
+.campaign-layout-layering .campaign-depth{min-height:403px}
+.campaign-layout-showcase .campaign-stage{margin-inline:calc(-1 * var(--gutter));background:var(--well)}
+.campaign-layout-showcase .campaign-depth .stage-sheet{width:145px;top:24%;right:15%;transform:rotate(17deg)}
+.campaign-layout-showcase .campaign-depth .stage-sheet:nth-of-type(2){left:15%;transform:rotate(-13deg)}
+.campaign-layout-showcase .campaign-depth .book{transform:perspective(850px) rotateY(22deg) rotateZ(7deg)}
+.campaign-layout-collage .campaign-stage{margin-inline:15px -34px;transform:rotate(-2deg);margin-block:53px 6px}
+.campaign-layout-collage .campaign-depth .book{width:225px;transform:perspective(800px) rotateY(-10deg) rotateZ(12deg)}
+.campaign-layout-collage .campaign-depth .stage-sheet{right:13%;top:42%;transform:rotate(-13deg)}
+.campaign-layout-collage .campaign-depth .stage-sheet:nth-of-type(2){left:11%;top:2%;transform:rotate(-15deg)}
+.campaign-layout-swiss .content{border-top:2px solid var(--rule);padding-top:26px}
+.campaign-layout-swiss .numbered .row{grid-template-columns:58px minmax(0,1fr)}
+.campaign-layout-editorial-split:not(.variant-campaign,.variant-kinetic) .rows{margin-inline-start:42px}
+
+.campaign-gallery{display:grid;gap:27px}
+.campaign-proof .caption{padding-inline:10px}
+.campaign-screen{position:relative}
+.variant-device .campaign-screen{border:8px solid color-mix(in srgb,var(--color-primary) 94%,white);border-radius:17px 17px 9px 9px;box-shadow:0 16px 27px #0003}
+.variant-device .campaign-screen:after{content:"";position:absolute;left:22%;right:22%;height:8px;bottom:-12px;background:var(--rule);border-radius:0 0 99px 99px}
+.variant-device .campaign-proof .caption{margin-top:22px}
+.variant-inside-pages .campaign-screen{border:0;box-shadow:12px 20px 32px #0002}
+.variant-inside-pages .campaign-screen img{object-fit:contain}
+.campaign-layout-showcase .campaign-gallery{grid-template-columns:1fr}
+.campaign-layout-showcase .campaign-proof:first-child .campaign-screen{margin-inline:-24px}
+.campaign-layout-diagonal .campaign-proof:first-child .campaign-screen{margin-inline:-5px;transform:rotate(-2.2deg)}
+.campaign-layout-diagonal .campaign-proof:nth-child(even) .campaign-screen{margin-inline:27px -14px;transform:rotate(2deg)}
+.campaign-layout-collage .campaign-proof:first-child .campaign-screen{width:92%;margin-inline-start:-12px;transform:rotate(-3deg)}
+.campaign-layout-collage .campaign-proof:nth-child(even) .campaign-screen{width:83%;margin-inline-start:auto;transform:rotate(3deg)}
+.campaign-layout-collage.variant-device .campaign-screen{border-radius:0;border:0;box-shadow:15px 22px 29px #0003}
+.campaign-layout-collage.variant-device .campaign-screen:after{display:none}
+
+.flow-funnel,.flow-cycle{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:24px;align-items:center}
+.flow-funnel ol,.flow-cycle ol,.flow-track{margin:0;padding:0;list-style:none}
+.flow-funnel li,.flow-cycle li{border-bottom:1px solid var(--rule);padding:13px 0;font-weight:750}
+.flow-track li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:15px;border-bottom:1px solid var(--rule);padding:20px 0}
+.flow-track li>span{color:var(--mark);font-weight:900;font-size:38px;line-height:1.2}
+.flow-architecture{border-left:3px solid var(--rule);padding-left:16px}
+.flow-architecture li:nth-child(even){margin-left:28px}
+.variant-billboard .metric strong{font-size:103px;line-height:1}
+.variant-matrix .compare{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}
+.variant-maker-story .profile-img{margin-inline:-18px 50px}
+.variant-value-stack .idx{font:800 38px/1 var(--font-body)}
+.variant-reward-table table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:28px}
+.variant-reward-table th,.variant-reward-table td{text-align:left;border-bottom:1px solid var(--rule);padding:10px 7px;overflow-wrap:anywhere}
+.variant-reward-table thead th{color:var(--mark)}
+.earlybird-info{border-left:3px solid var(--mark);padding-left:22px}
+@media(prefers-reduced-motion:no-preference){
+.variant-kinetic .hero-head h1{animation:campaign-reveal 850ms cubic-bezier(.18,.75,.22,1) backwards}
+.variant-kinetic .campaign-depth{animation:campaign-reveal 950ms 180ms cubic-bezier(.18,.75,.22,1) backwards}
+}
+@keyframes campaign-reveal{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+
+
+.campaign-layout-editorial-split .hero-head .lede{white-space:normal}
+.variant-device .proof-page .campaign-screen{border:0;border-radius:0;box-shadow:13px 18px 28px #0002}
+.variant-device .proof-page .campaign-screen:after{display:none}
+.campaign-layout-showcase .proof-page .campaign-screen{width:82%;margin-left:auto}
+.campaign-layout-diagonal .proof-page .campaign-screen{width:83%;margin-inline:auto -4px}
+.campaign-layout-collage.variant-bundle-stage .campaign-stage{margin-inline:-18px 35px;background:var(--color-background);transform:rotate(-3deg)}
+.campaign-layout-collage.variant-bundle-stage .campaign-depth{justify-items:start;padding-inline-start:14%}
+.campaign-layout-collage.variant-bundle-stage .campaign-depth .book{width:249px;transform:perspective(900px) rotateX(12deg) rotateY(-6deg) rotateZ(-12deg)}
+.campaign-layout-collage.variant-bundle-stage .stage-sheet{width:152px;right:5%;top:39%;transform:rotate(19deg)}
+.campaign-layout-collage.variant-bundle-stage .stage-sheet:nth-of-type(2){left:auto;right:6%;top:4%;transform:rotate(8deg)}
+.campaign-layout-swiss.variant-value-stack .idx{font-size:51px}
+.campaign-layout-swiss.variant-value-stack .row:nth-child(2){background:var(--well);padding-inline:12px;border-inline-start:4px solid var(--mark)}
+.campaign-layout-editorial-split.variant-value-stack .rows{margin-inline-start:0}
+.campaign-layout-editorial-split.variant-value-stack .row{grid-template-columns:55px minmax(0,1fr)}
+.campaign-layout-editorial-split.variant-value-stack .row:nth-of-type(2){margin-left:26px}
+.campaign-layout-editorial-split.variant-value-stack .row:nth-of-type(3){margin-left:50px}
+.campaign-layout-minimal-space.variant-value-stack .row{grid-template-columns:100px minmax(0,1fr);padding-block:30px}
+.campaign-layout-minimal-space.variant-value-stack .idx{font-family:var(--font-heading);font-size:55px;font-weight:600}
+.campaign-layout-swiss.variant-value-stack .row{grid-template-columns:75px minmax(0,1fr)}
+.campaign-layout-swiss.variant-value-stack .idx{white-space:nowrap}
+/* Independent campaign panel, including for projects that use no graphical effects. */
+.variant-message-poster{padding:0}
+.message-poster{position:relative;isolation:isolate;overflow:hidden;padding:76px var(--gutter);min-height:365px;display:grid;align-items:center}
+.message-poster>div:last-child{position:relative;z-index:0}
+.message-poster h2{max-width:560px;font:850 clamp(56px,9vw,78px)/1.13 var(--font-heading);letter-spacing:-.067em}
+.message-poster .lede{max-width:510px}
+.message-poster .statement{max-width:520px;padding:16px 0;font-size:32px}
+.variant-message-poster .visual-full{margin-inline:0;margin-block:0;padding-bottom:18px}

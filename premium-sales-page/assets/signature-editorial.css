@@ -1,0 +1,90 @@
+/* Opt-in campaign compositions. They share the existing dark palette, not the page copy. */
+.dark-signature .signature-head{position:relative;margin-bottom:35px}
+.dark-signature .signature-head .kicker{margin-bottom:13px}
+.dark-signature .signature-eyebrow{
+  display:table;border:1px solid var(--rule);border-radius:99px;padding:3px 13px 4px;margin-bottom:21px;
+  color:var(--mark);font:660 18px/1.35 var(--font-body);letter-spacing:.095em
+}
+.dark-signature .signature-head h2{font-weight:760}
+.dark-signature.signature-orbital .signature-head h2{font-weight:600}
+.dark-signature .signature-emphasis{color:var(--mark)}
+.dark-signature.signature-orbital :is(.signature-surface-color,.signature-surface-dark) .signature-emphasis{color:var(--signature-metal)}
+.dark-signature .signature-layout-hero-poster .signature-hero-copy{position:relative;z-index:2;width:100%}
+.dark-signature .signature-layout-hero-poster .signature-head{margin-bottom:0}
+.dark-signature .signature-hero-scene{position:relative;margin-inline:calc(-1 * var(--gutter))}
+.dark-signature .signature-hero-scene img{mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 84%,transparent)}
+.dark-signature .signature-hero-scene figcaption{padding-inline:var(--gutter);margin-top:0}
+.dark-signature.signature-angular .signature-layout-hero-poster .signature-hero-scene{margin-top:-48px}
+.dark-signature.signature-angular .signature-layout-hero-poster .signature-head{padding-bottom:12px}
+.dark-signature.signature-orbital .signature-layout-hero-poster .signature-hero-copy{width:100%;border-left:1px solid var(--signature-metal);padding-left:17px}
+.dark-signature.signature-orbital .signature-layout-hero-poster .signature-hero-scene{margin-top:-37px;margin-right:calc(-1 * var(--gutter))}
+.dark-signature.signature-orbital .signature-hero-scene img{mask-image:linear-gradient(to bottom,transparent,#000 21%,#000 87%,transparent)}
+.dark-signature section[data-section].signature-layout-check-overlap{padding-bottom:calc(var(--section-space) * var(--signature-spacing) + 7px)}
+.dark-signature .signature-layout-check-overlap .signature-head{padding-bottom:33px;border-bottom:1px solid var(--rule)}
+.dark-signature .signature-layout-check-overlap .signature-check-tray{
+  position:relative;margin-top:-53px;padding:11px 24px 16px;
+  border-top:2px solid var(--signature-metal);background-color:var(--surface);
+  background-image:linear-gradient(144deg,color-mix(in srgb,var(--ink) 9%,transparent),transparent 64%);
+  box-shadow:0 19px 32px #0003
+}
+.dark-signature.signature-angular .signature-layout-check-overlap .signature-check-tray{margin-right:23px}
+.dark-signature.signature-orbital .signature-layout-check-overlap .signature-check-tray{margin-left:38px;border-radius:0 31px 0 0}
+.dark-signature .signature-layout-check-overlap .rows>.row:nth-child(n),
+.dark-signature .signature-layout-check-rail .rows>.row:nth-child(n){
+  margin:0;border:0;border-bottom:1px solid var(--rule);background:transparent;padding:18px 0
+}
+.dark-signature .signature-layout-check-overlap .rows>.row:last-child{border-bottom:0}
+.dark-signature .signature-layout-check-overlap .micro-icon{border:1px solid var(--rule);padding:4px;margin-top:1px;width:30px;height:30px}
+.dark-signature.signature-orbital .signature-layout-check-overlap .micro-icon{border-radius:50%}
+.dark-signature .signature-layout-check-rail .signature-check-tray{margin-inline-start:42px;padding-inline-start:21px;border-inline-start:2px solid var(--rule)}
+.dark-signature .signature-layout-check-rail .rows>.row:nth-child(even){margin-inline-start:24px}
+.dark-signature .signature-option{
+  display:grid;grid-template-columns:103px minmax(0,1fr);gap:20px;
+  padding:22px 0 25px;border-top:1px solid var(--rule)
+}
+.dark-signature .signature-option h3,.dark-signature .signature-point h3{font-size:33px;font-weight:740;line-height:1.28}
+.dark-signature .signature-option p,.dark-signature .signature-point p{font-size:31px;line-height:1.54;margin-top:10px}
+.dark-signature .signature-letter,.dark-signature .signature-number{color:var(--mark);font:730 76px/.96 var(--font-heading);letter-spacing:-.075em}
+.dark-signature.signature-orbital .signature-letter{color:var(--signature-metal);font-weight:500}
+.dark-signature .signature-layout-compare-interlude>.visual-full{margin-block:0 22px}
+.dark-signature .signature-layout-compare-interlude>.signature-option:last-child{padding-left:38px}
+.dark-signature .signature-layout-compare-interlude>.visual-full img{display:block}
+.dark-signature.signature-angular .signature-layout-compare-interlude>.visual-full img{clip-path:polygon(0 6%,100% 0,100% 93%,0 100%)}
+.dark-signature.signature-orbital .signature-layout-compare-interlude>.visual-full img{border-radius:80px 0 0 0}
+.dark-signature .signature-option-pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.dark-signature .signature-option-pair .signature-option{display:block}
+.dark-signature .signature-option-pair .signature-letter{display:block;margin-bottom:12px}
+.dark-signature .signature-point{position:relative;min-width:0}
+.dark-signature .signature-lead-point{
+  margin-right:22px;border-top:2px solid var(--signature-metal);border-bottom:1px solid var(--rule);padding:30px 26px;
+  background-color:var(--surface);background-image:linear-gradient(126deg,color-mix(in srgb,var(--mark) 12%,var(--surface)),var(--surface) 86%)
+}
+.dark-signature .signature-lead-point .signature-point{display:grid;grid-template-columns:118px minmax(0,1fr);gap:20px}
+.dark-signature .signature-lead-point .signature-number{font-size:102px;color:transparent;-webkit-text-stroke:1.5px var(--signature-metal)}
+.dark-signature .signature-point-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 23px;margin-top:27px}
+.dark-signature .signature-point-grid .signature-point{border-top:1px solid var(--rule);padding:17px 0 21px}
+.dark-signature .signature-point-grid .signature-number{display:table;font-size:44px;margin-bottom:12px}
+.dark-signature .signature-point-path{border-left:1px solid var(--rule);padding-left:25px;margin-left:13px}
+.dark-signature .signature-point-path .signature-point{display:grid;grid-template-columns:93px minmax(0,1fr);gap:19px;padding:21px 0 24px;border-top:1px solid var(--rule)}
+.dark-signature .signature-point-path .signature-point:nth-child(even){padding-left:22px}
+.dark-signature .signature-point-path .signature-number{color:transparent;-webkit-text-stroke:1px var(--signature-metal);font-weight:540}
+.dark-signature .signature-point-path .signature-point::before{content:"";position:absolute;top:30px;left:-30px;width:8px;height:8px;border-radius:50%;background:var(--signature-metal)}
+.dark-signature .signature-layout-points-orbit .signature-point h3{color:var(--ink)}
+.dark-signature .signature-folio{
+  position:relative;margin-top:29px;border-radius:2px 12px 11px 4px;padding:21px 18px 13px 66px;background:#dcd8c8;
+  background-image:linear-gradient(90deg,#c5c2b0 0%,#ede8d6 7%,#e4decc 9%,#96967e 10%,#dcd8c8 11%);
+  box-shadow:12px 15px 0 -5px #d3d3bf,15px 19px 24px #0a292a30
+}
+.dark-signature .signature-folio .gallery-img{margin:0;background:#f5f2e6;border-color:#a8aa93}
+.dark-signature .signature-folio .caption{padding:7px 13px 12px;font-size:28px}
+.dark-signature .signature-layout-offer-closing .signature-head{text-align:center;margin-bottom:0}
+.dark-signature .signature-layout-offer-closing .signature-eyebrow{margin-inline:auto}
+.dark-signature .signature-closing>.visual-full{margin-block:-13px 5px}
+.dark-signature .signature-closing>.visual-full img{mask-image:linear-gradient(to bottom,transparent,#000 22%,#000 76%,transparent)}
+.dark-signature .signature-closing>.visual-full .caption{text-align:center}
+.dark-signature .signature-price-panel{position:relative;padding:23px 22px 0;border-top:1px solid var(--signature-metal)}
+.dark-signature .signature-layout-offer-closing .signature-price-panel{margin-inline:28px}
+.dark-signature .signature-layout-offer-ticket .signature-closing{display:grid;grid-template-columns:1.08fr .92fr;gap:12px;align-items:center}
+.dark-signature .signature-layout-offer-ticket .signature-closing>.visual-full{margin:0}
+.dark-signature .signature-layout-offer-ticket .price{font-size:48px}
+.dark-signature .signature-price-panel .action{border:0;border-radius:0}

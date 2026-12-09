@@ -1,0 +1,12 @@
+{
+  "name": "TECH FUTURE",
+  "style": "tech",
+  "colors": {
+    "primary": "#10192F",
+    "secondary": "#181D42",
+    "accent": "#7EFADF",
+    "background": "#E9F2FB",
+    "text": "#131D37",
+    "highlight": "#3249A4"
+  }
+}

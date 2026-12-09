@@ -1,0 +1,22 @@
+{
+  "name": "BOLD BUSINESS",
+  "style": "cinematic",
+  "colors": {
+    "primary": "#16110F",
+    "secondary": "#2B190F",
+    "accent": "#FF974D",
+    "background": "#FFF0E1",
+    "text": "#2C1B13",
+    "highlight": "#933711"
+  },
+  "art": {
+    "layout": "type-led",
+    "typography": "display-sans",
+    "visual": "studio",
+    "layouts": {
+      "hero": "type-led",
+      "mockup": "diagonal",
+      "gallery": "showcase"
+    }
+  }
+}

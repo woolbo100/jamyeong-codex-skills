@@ -1,9 +1,11 @@
 # jamyeong-codex-skills
 
-Version: v1.7.1
+Version: v1.8.0
 
 `jamyeong-codex-skills` is a collection of Codex skills for Korean content, design, and brand asset production.
 
+- `jamyeong-picture-book-studio`: 자명 AI 그림책 제작 스튜디오. 이야기, 캐릭터, 장면별 원고와 삽화 프롬프트부터 판형, 펼침면, Canva 편집용 파일까지 구성합니다.
+- `premium-sales-page`: 프리미엄 지식창업 상세페이지 스킬. 전자책, 강의, VOD, 디지털 상품의 판매 기획, 디자인, 고해상도 통합·분할 이미지와 편집 원본을 만듭니다.
 - `ebook-studio`: plans and produces Korean ebooks from a topic, outline, or draft. It helps with editorial structure, manuscript writing, editable Word output, cover direction, copyright-page background imagery, and chapter opener image planning.
 - `brand-sns-content-studio`: turns one topic into brand-aligned Korean content tailored for multiple SNS channels, including channel-specific copy, captions, carousel scripts, short-form video scripts, titles, CTAs, hashtags, and repurposing plans.
 - `logo-automation-system`: creates logo concepts, logo variations, brand-fit mockup prompts/assets, and concise brand guidelines from a brand brief and optional reference images.
@@ -15,6 +17,8 @@ Version: v1.7.1
 
 ## 주요 기능
 
+- 그림책의 캐릭터 일관성, 장면별 한영 프롬프트, 판형과 페이지 구성, 요청 시 삽화 생성과 Canva 편집
+- 지식상품의 구매 흐름 설계, AUTO·PRESET·CUSTOM 디자인 선택, DARK SIGNATURE, 모바일 검수와 판매 플랫폼용 이미지 분할
 - 주제 입력을 바탕으로 제목, 부제, 독자 정의, 한 문장 약속, 목차 설계
 - 한국어 전자책 원고 작성과 장별 학습 목표 구성
 - 사례, 자기점검, 실천 박스, 체크리스트가 포함된 본문 구조화
@@ -41,6 +45,9 @@ Version: v1.7.1
 ## 저장소 구조
 
 ```text
+jamyeong-picture-book-studio/
+premium-sales-page/
+
 brand-sns-content-studio/
 |-- SKILL.md
 |-- agents/
@@ -118,6 +125,27 @@ cp -R naver-blog-ai-poster ~/.codex/skills/naver-blog-ai-poster
 
 설치 후 새 Codex 작업에서 `$ebook-studio`, `$brand-sns-content-studio`, `$logo-automation-system`, `$one-person-brand-visual-kit`, `$homepage-brief-to-site`, `$anime-cardnews-studio`, `$motion-graphic-studio`, 또는 `$naver-blog-ai-poster`로 호출할 수 있습니다.
 
+### 그림책과 프리미엄 상세페이지 설치
+
+[저장소 ZIP](https://github.com/woolbo100/jamyeong-codex-skills/archive/refs/heads/main.zip)을 내려받아 압축을 풀거나 위의 Git 명령으로 저장소를 받습니다. 내려받은 저장소 폴더에서 다음 명령을 실행합니다.
+
+Windows PowerShell
+
+```powershell
+$skillDir = Join-Path $env:USERPROFILE '.agents\skills'
+New-Item -ItemType Directory -Force $skillDir | Out-Null
+Copy-Item -Recurse -Force .\jamyeong-picture-book-studio, .\premium-sales-page -Destination $skillDir
+```
+
+macOS 또는 Linux
+
+```bash
+mkdir -p ~/.agents/skills
+cp -R jamyeong-picture-book-studio premium-sales-page ~/.agents/skills/
+```
+
+새 Codex 채팅에서 `$jamyeong-picture-book-studio` 또는 `$premium-sales-page`를 선택합니다. 이미지 생성·Canva 도구와 상세페이지 렌더링 준비는 각 스킬의 안내를 참고하세요. [그림책 사용 안내](jamyeong-picture-book-studio/README.md) · [상세페이지 사용 안내](premium-sales-page/README.md)
+
 `motion-graphic-studio` GitHub 폴더 링크:
 
 <https://github.com/woolbo100/jamyeong-codex-skills/tree/main/motion-graphic-studio>
@@ -172,7 +200,14 @@ $naver-blog-ai-poster
 캔바 AI 활용법을 주제로 40~60대 강사 대상 네이버 블로그 글을 작성해서 임시저장해줘.
 ```
 
-## v1.7.1 Full-Bleed Premium Edition
+## 변경 이력
+
+### v1.8.0 신규 스킬 2종
+
+- 자명 AI 그림책 제작 스튜디오 v0.4.1 등록. 서체와 프리미엄 본문 디자인, Canva 편집 안내, 입력 예제와 검사 규칙을 함께 제공합니다.
+- 프리미엄 지식창업 상세페이지 제작 스킬 v1.8.0 등록. 디자인 선택 모드, 프리셋, 판매 기획과 출력 도구를 함께 제공합니다.
+
+### v1.7.1 Full-Bleed Premium Edition
 
 `ebook-studio`의 표지, 부·장 간지, 판권 배경, 전면 삽화가 지정 판형의 네 가장자리까지 차도록 바뀌었습니다. 기본 판형은 A4 세로입니다. 전면 이미지는 비율을 유지해 크롭하고, 판권 문구는 배경과 같은 쪽에서 Word로 편집할 수 있습니다. 기존 `book.json`에서 `design.page`가 `A5`라면 A5로 출력됩니다. A4가 필요하면 `A4`로 바꾸세요.
 

@@ -1,0 +1,31 @@
+{
+  "angular": {
+    "darkSignature": {
+      "character": "angular",
+      "spacing": 1.43
+    },
+    "hero": "hero-poster",
+    "empathy": "check-overlap",
+    "comparison": "compare-interlude",
+    "points": "points-feature",
+    "preview": "folio-spread",
+    "offer": "offer-closing"
+  },
+  "orbital": {
+    "darkSignature": {
+      "character": "orbital",
+      "spacing": 1.43
+    },
+    "hero": "hero-poster",
+    "empathy": "check-overlap",
+    "comparison": "compare-interlude",
+    "points": "points-orbit",
+    "preview": "folio-spread",
+    "offer": "offer-closing"
+  },
+  "alternatives": {
+    "empathy": "check-rail",
+    "comparison": "compare-pair",
+    "offer": "offer-ticket"
+  }
+}

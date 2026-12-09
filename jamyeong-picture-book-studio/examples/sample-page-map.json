@@ -1,0 +1,609 @@
+{
+  "schema_version": "0.3",
+  "project_id": "book-fog-friends",
+  "total_pages": 21,
+  "body_pages": 20,
+  "spreads": 10,
+  "pages": [
+    {
+      "number": 1,
+      "type": "title",
+      "scene_id": null,
+      "side": "right",
+      "spread_id": null,
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": null,
+      "text": {
+        "text_kr": "안개 속 한 걸음\n도담과 솔이 나란히 찾은 길",
+        "rect": {
+          "x": 0.15,
+          "y": 0.25,
+          "width": 0.7,
+          "height": 0.48
+        },
+        "typography": {
+          "family": "본고딕",
+          "size_pt": 17,
+          "color": "#243329",
+          "alignment": "left"
+        }
+      }
+    },
+    {
+      "number": 2,
+      "type": "illustration",
+      "scene_id": "scene-01",
+      "side": "left",
+      "spread_id": "spread-01",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": {
+        "asset_id": "asset-scene-01",
+        "path": "images/scene-01.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "crop": null,
+        "fit": "cover"
+      },
+      "text": null
+    },
+    {
+      "number": 3,
+      "type": "text",
+      "scene_id": "scene-01",
+      "side": "right",
+      "spread_id": "spread-01",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": null,
+      "text": {
+        "text_kr": "안개가 풀밭 위에 이불처럼 내려앉았어요. 도담은 파란 주머니를 꼭 쥐고 아침 길을 나섰어요.",
+        "rect": {
+          "x": 0.15,
+          "y": 0.25,
+          "width": 0.7,
+          "height": 0.48
+        },
+        "typography": {
+          "family": "본고딕",
+          "size_pt": 17,
+          "color": "#243329",
+          "alignment": "left"
+        }
+      }
+    },
+    {
+      "number": 4,
+      "type": "illustration",
+      "scene_id": "scene-02",
+      "side": "left",
+      "spread_id": "spread-02",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": {
+        "asset_id": "asset-scene-02",
+        "path": "images/scene-02.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "crop": null,
+        "fit": "cover"
+      },
+      "text": null
+    },
+    {
+      "number": 5,
+      "type": "text",
+      "scene_id": "scene-02",
+      "side": "right",
+      "spread_id": "spread-02",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": null,
+      "text": {
+        "text_kr": "커다란 잎 밑에서 작은 목소리가 들렸어요. 도담이 몸을 낮추자 달팽이가 조심스럽게 고개를 내밀었어요.",
+        "rect": {
+          "x": 0.15,
+          "y": 0.25,
+          "width": 0.7,
+          "height": 0.48
+        },
+        "typography": {
+          "family": "본고딕",
+          "size_pt": 17,
+          "color": "#243329",
+          "alignment": "left"
+        }
+      }
+    },
+    {
+      "number": 6,
+      "type": "illustration",
+      "scene_id": "scene-03",
+      "side": "left",
+      "spread_id": "spread-03",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": {
+        "asset_id": "asset-scene-03",
+        "path": "images/scene-03.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "crop": null,
+        "fit": "cover"
+      },
+      "text": null
+    },
+    {
+      "number": 7,
+      "type": "text",
+      "scene_id": "scene-03",
+      "side": "right",
+      "spread_id": "spread-03",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": null,
+      "text": {
+        "text_kr": "도담이 앞서 뛰어가 보니 길이 두 갈래였어요. 돌아보니 솔은 아직 저만큼 뒤에 있었어요.",
+        "rect": {
+          "x": 0.15,
+          "y": 0.25,
+          "width": 0.7,
+          "height": 0.48
+        },
+        "typography": {
+          "family": "본고딕",
+          "size_pt": 17,
+          "color": "#243329",
+          "alignment": "left"
+        }
+      }
+    },
+    {
+      "number": 8,
+      "type": "illustration",
+      "scene_id": "scene-04",
+      "side": "left",
+      "spread_id": "spread-04",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": {
+        "asset_id": "asset-scene-04",
+        "path": "images/scene-04.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "crop": null,
+        "fit": "cover"
+      },
+      "text": null
+    },
+    {
+      "number": 9,
+      "type": "text",
+      "scene_id": "scene-04",
+      "side": "right",
+      "spread_id": "spread-04",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": null,
+      "text": {
+        "text_kr": "도담은 발끝을 솔 옆에 맞췄어요. 한 걸음이 느려지자 물방울이 톡 떨어지는 소리도 들렸어요.",
+        "rect": {
+          "x": 0.15,
+          "y": 0.25,
+          "width": 0.7,
+          "height": 0.48
+        },
+        "typography": {
+          "family": "본고딕",
+          "size_pt": 17,
+          "color": "#243329",
+          "alignment": "left"
+        }
+      }
+    },
+    {
+      "number": 10,
+      "type": "illustration",
+      "scene_id": "scene-05",
+      "side": "left",
+      "spread_id": "spread-05",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": {
+        "asset_id": "asset-scene-05",
+        "path": "images/scene-05.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "crop": null,
+        "fit": "cover"
+      },
+      "text": null
+    },
+    {
+      "number": 11,
+      "type": "text",
+      "scene_id": "scene-05",
+      "side": "right",
+      "spread_id": "spread-05",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": null,
+      "text": {
+        "text_kr": "솔이 고개를 기울였어요. 저쪽에서 물이 돌을 두드리는 소리가 똑똑 울렸어요.",
+        "rect": {
+          "x": 0.15,
+          "y": 0.25,
+          "width": 0.7,
+          "height": 0.48
+        },
+        "typography": {
+          "family": "본고딕",
+          "size_pt": 17,
+          "color": "#243329",
+          "alignment": "left"
+        }
+      }
+    },
+    {
+      "number": 12,
+      "type": "illustration",
+      "scene_id": "scene-06",
+      "side": "left",
+      "spread_id": "spread-06",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": {
+        "asset_id": "asset-scene-06",
+        "path": "images/scene-06.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "crop": null,
+        "fit": "cover"
+      },
+      "text": null
+    },
+    {
+      "number": 13,
+      "type": "text",
+      "scene_id": "scene-06",
+      "side": "right",
+      "spread_id": "spread-06",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": null,
+      "text": {
+        "text_kr": "이번에는 솔이 먼저 움직였어요. 도담은 솔의 길이 어디로 이어지나 조용히 따라갔어요.",
+        "rect": {
+          "x": 0.15,
+          "y": 0.25,
+          "width": 0.7,
+          "height": 0.48
+        },
+        "typography": {
+          "family": "본고딕",
+          "size_pt": 17,
+          "color": "#243329",
+          "alignment": "left"
+        }
+      }
+    },
+    {
+      "number": 14,
+      "type": "illustration",
+      "scene_id": "scene-07",
+      "side": "left",
+      "spread_id": "spread-07",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": {
+        "asset_id": "asset-scene-07",
+        "path": "images/scene-07.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "crop": null,
+        "fit": "cover"
+      },
+      "text": null
+    },
+    {
+      "number": 15,
+      "type": "text",
+      "scene_id": "scene-07",
+      "side": "right",
+      "spread_id": "spread-07",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": null,
+      "text": {
+        "text_kr": "안개가 조금씩 옅어졌어요. 물가에 놓인 하얀 돌 세 개를 보자 솔이 반갑게 더듬이를 들었어요.",
+        "rect": {
+          "x": 0.15,
+          "y": 0.25,
+          "width": 0.7,
+          "height": 0.48
+        },
+        "typography": {
+          "family": "본고딕",
+          "size_pt": 17,
+          "color": "#243329",
+          "alignment": "left"
+        }
+      }
+    },
+    {
+      "number": 16,
+      "type": "illustration",
+      "scene_id": "scene-08",
+      "side": "left",
+      "spread_id": "spread-08",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": {
+        "asset_id": "asset-scene-08",
+        "path": "images/scene-08.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "crop": null,
+        "fit": "cover"
+      },
+      "text": null
+    },
+    {
+      "number": 17,
+      "type": "text",
+      "scene_id": "scene-08",
+      "side": "right",
+      "spread_id": "spread-08",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": null,
+      "text": {
+        "text_kr": "솔의 집은 돌 사이의 조그만 틈이었어요. 둘은 물소리가 잦아들 때까지 인사를 나눴어요.",
+        "rect": {
+          "x": 0.15,
+          "y": 0.25,
+          "width": 0.7,
+          "height": 0.48
+        },
+        "typography": {
+          "family": "본고딕",
+          "size_pt": 17,
+          "color": "#243329",
+          "alignment": "left"
+        }
+      }
+    },
+    {
+      "number": 18,
+      "type": "illustration",
+      "scene_id": "scene-09",
+      "side": "left",
+      "spread_id": "spread-09",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": {
+        "asset_id": "asset-scene-09",
+        "path": "images/scene-09.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "crop": null,
+        "fit": "cover"
+      },
+      "text": null
+    },
+    {
+      "number": 19,
+      "type": "text",
+      "scene_id": "scene-09",
+      "side": "right",
+      "spread_id": "spread-09",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": null,
+      "text": {
+        "text_kr": "돌아오는 길에 도담은 이끼 사이로 올라온 연한 새순을 봤어요. 아침에는 뛰어가느라 보지 못한 새순이었어요.",
+        "rect": {
+          "x": 0.15,
+          "y": 0.25,
+          "width": 0.7,
+          "height": 0.48
+        },
+        "typography": {
+          "family": "본고딕",
+          "size_pt": 17,
+          "color": "#243329",
+          "alignment": "left"
+        }
+      }
+    },
+    {
+      "number": 20,
+      "type": "illustration",
+      "scene_id": "scene-10",
+      "side": "left",
+      "spread_id": "spread-10",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": {
+        "asset_id": "asset-scene-10",
+        "path": "images/scene-10.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "crop": null,
+        "fit": "cover"
+      },
+      "text": null
+    },
+    {
+      "number": 21,
+      "type": "text",
+      "scene_id": "scene-10",
+      "side": "right",
+      "spread_id": "spread-10",
+      "background_color": "#FFF7E7",
+      "safe_area": {
+        "top": 0.1,
+        "right": 0.1,
+        "bottom": 0.1,
+        "left": 0.1
+      },
+      "image": null,
+      "text": {
+        "text_kr": "다음 날, 둘은 꽃잎 길에서 다시 만났어요. 도담은 솔 옆에 발을 나란히 놓고 천천히 걸었어요.",
+        "rect": {
+          "x": 0.15,
+          "y": 0.25,
+          "width": 0.7,
+          "height": 0.48
+        },
+        "typography": {
+          "family": "본고딕",
+          "size_pt": 17,
+          "color": "#243329",
+          "alignment": "left"
+        }
+      }
+    }
+  ]
+}

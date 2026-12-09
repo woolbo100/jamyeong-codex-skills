@@ -1,0 +1,12 @@
+{
+  "name": "PREMIUM BLACK GOLD",
+  "style": "luxury",
+  "colors": {
+    "primary": "#1A1919",
+    "secondary": "#2C2118",
+    "accent": "#E8C581",
+    "background": "#EAE0CC",
+    "text": "#261C16",
+    "highlight": "#805B22"
+  }
+}

@@ -1,0 +1,13 @@
+body{background:#eee3d1;color:#30231e}
+main{background:#f3ebdd}
+section,.review-stamp{--ink:#30231e;--mark:#775535;--rule:#ab8c625f;--well:#e5d6bf;color:var(--ink);background:#f3ebdd}
+.tone-paper{background:#f3ebdd}
+.tone-ivory{background:#fbf7ee}
+.tone-ink{--ink:#f6ead7;--mark:#ddba80;--rule:#bd9a666e;--well:#3b302b;background:#242222}
+.tone-brown{--ink:#fbedd7;--mark:#e1be89;--rule:#d1ac7770;--well:#352620;background:#32241f}
+.kicker{color:var(--mark)}
+.book-stage{background:radial-gradient(ellipse at 53% 48%,#bfa07530,transparent 65%),var(--well)}
+.book{background:#372924;color:#efdbb9}
+.cover-type{border:1px solid #bfa37970;background:radial-gradient(ellipse at 85% 78%,#8a6d4650,transparent 55%),#3d2d28}
+.review-stamp{color:#694729;background:#e9d6ac}
+

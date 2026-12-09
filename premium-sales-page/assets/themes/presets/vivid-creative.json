@@ -1,0 +1,12 @@
+{
+  "name": "VIVID CREATIVE",
+  "style": "cinematic",
+  "colors": {
+    "primary": "#24134B",
+    "secondary": "#571962",
+    "accent": "#FFD855",
+    "background": "#FBEEFF",
+    "text": "#2B1645",
+    "highlight": "#672984"
+  }
+}

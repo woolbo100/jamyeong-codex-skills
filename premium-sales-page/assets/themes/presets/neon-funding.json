@@ -1,0 +1,32 @@
+{
+  "name": "NEON FUNDING",
+  "style": "tech",
+  "colors": {
+    "primary": "#10120B",
+    "secondary": "#20290F",
+    "accent": "#D8FC53",
+    "background": "#EBF4D9",
+    "text": "#1D2412",
+    "highlight": "#405609"
+  },
+  "art": {
+    "layout": "diagonal",
+    "typography": "display-sans",
+    "visual": "device",
+    "layouts": {
+      "hero": "diagonal",
+      "gallery": "diagonal",
+      "mockup": "showcase",
+      "process": "swiss",
+      "bundle": "swiss"
+    }
+  },
+  "tones": {
+    "brown": {
+      "text": "#F1F6E3"
+    },
+    "ink": {
+      "text": "#F6F8EA"
+    }
+  }
+}

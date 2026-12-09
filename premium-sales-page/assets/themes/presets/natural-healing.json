@@ -1,0 +1,12 @@
+{
+  "name": "NATURAL HEALING",
+  "style": "natural",
+  "colors": {
+    "primary": "#26352E",
+    "secondary": "#365245",
+    "accent": "#C5D49B",
+    "background": "#F0F3E6",
+    "text": "#283A30",
+    "highlight": "#446548"
+  }
+}

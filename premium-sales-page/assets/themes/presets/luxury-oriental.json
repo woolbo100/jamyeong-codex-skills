@@ -1,0 +1,12 @@
+{
+  "name": "LUXURY ORIENTAL",
+  "style": "luxury",
+  "colors": {
+    "primary": "#391A27",
+    "secondary": "#512D45",
+    "accent": "#D9B57D",
+    "background": "#F3E6DA",
+    "text": "#391E29",
+    "highlight": "#78344C"
+  }
+}
