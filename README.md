@@ -1,6 +1,6 @@
 # jamyeong-codex-skills
 
-Version: v1.7.0
+Version: v1.7.1
 
 `jamyeong-codex-skills` is a collection of Codex skills for Korean content, design, and brand asset production.
 
@@ -172,15 +172,22 @@ $naver-blog-ai-poster
 캔바 AI 활용법을 주제로 40~60대 강사 대상 네이버 블로그 글을 작성해서 임시저장해줘.
 ```
 
+## v1.7.1 Full-Bleed Premium Edition
+
+`ebook-studio`의 표지, 부·장 간지, 판권 배경, 전면 삽화가 지정 판형의 네 가장자리까지 차도록 바뀌었습니다. 기본 판형은 A4 세로입니다. 전면 이미지는 비율을 유지해 크롭하고, 판권 문구는 배경과 같은 쪽에서 Word로 편집할 수 있습니다. 기존 `book.json`에서 `design.page`가 `A5`라면 A5로 출력됩니다. A4가 필요하면 `A4`로 바꾸세요.
+
+기존 설치본을 업데이트할 때는 저장소에서 `ebook-studio` 폴더의 **내용**을 기존 스킬 폴더 안에 덮어씁니다. 기존 폴더 안에 `ebook-studio`가 한 겹 더 생기지 않도록 확인하세요. 새 설치는 위와 같이 스킬 폴더를 통째로 복사합니다.
+
 ## DOCX 빌드
 
-`ebook-studio/scripts/build_ebook.py`는 `python-docx`가 필요합니다.
+`ebook-studio/scripts/build_ebook.py`에는 `python-docx`와 `Pillow`가 필요합니다.
 
 ```bash
+python -m pip install python-docx Pillow
 python ebook-studio/scripts/build_ebook.py book.json output.docx
 ```
 
-입력 스키마는 `ebook-studio/references/book-schema.md`를 참고하고, 시작 템플릿은 `ebook-studio/templates/book-template.json` 또는 `ebook-studio/assets/book-template.json`을 사용할 수 있습니다.
+입력 스키마는 `ebook-studio/references/book-schema.md`에서 확인할 수 있습니다. 시작 템플릿은 `ebook-studio/assets/book-template.json`입니다.
 
 ## 라이선스
 

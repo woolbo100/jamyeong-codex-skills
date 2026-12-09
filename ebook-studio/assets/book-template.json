@@ -12,7 +12,7 @@
     "disclaimer": ""
   },
   "design": {
-    "page": "A5",
+    "page": "A4",
     "accent": "#7C5AA6",
     "text": "#2C2630",
     "muted": "#F2ECF6",
@@ -29,6 +29,7 @@
       "number": 1,
       "title": "첫 번째 장 제목",
       "subtitle": "장 핵심 메시지",
+      "part_image": "",
       "image": "images/ch01.png",
       "blocks": [
         {"type": "heading", "level": 2, "text": "소제목"},

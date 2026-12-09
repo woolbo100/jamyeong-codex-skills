@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Build an editable Korean A4 ebook DOCX from book.json."""
+"""Build an editable Korean ebook DOCX from book.json."""
 from __future__ import annotations
 
 import json
 import sys
 import zipfile
+from io import BytesIO
+from math import isfinite
 from pathlib import Path
 
 from docx import Document
@@ -13,7 +15,8 @@ from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
-from docx.shared import Cm, Pt, RGBColor
+from docx.shared import Cm, Mm, Pt, RGBColor, Twips
+from PIL import Image, ImageOps
 
 
 def rgb(value: str) -> RGBColor:
@@ -44,28 +47,40 @@ def set_cell_margins(cell) -> None:
         node.set(qn("w:type"), "dxa")
 
 
-def resolve_image(path: str | None, base: Path) -> Path | None:
-    if not path:
+def resolve_image(image: str | dict | None, base: Path) -> tuple[Path, tuple] | None:
+    if not image:
         return None
-    image = Path(path)
-    if not image.is_absolute():
-        image = base / image
-    return image if image.exists() else None
+    path, crop = (image, (0.5, 0.5)) if isinstance(image, str) else (
+        image["path"], tuple(image.get("crop", (0.5, 0.5)))
+    )
+    if len(crop) != 2 or not all(0 <= value <= 1 for value in crop):
+        raise ValueError(f"Invalid crop for {path}: use two values from 0 to 1.")
+    resolved = base / path
+    return (resolved, crop) if resolved.is_file() else None
+
+
+def page_dimensions(page: str | dict) -> tuple:
+    formats = {
+        "A3": (297, 420), "A4": (210, 297), "A5": (148, 210), "A6": (105, 148),
+        "B5": (176, 250), "LETTER": (215.9, 279.4),
+    }
+    if isinstance(page, str):
+        dimensions = formats.get(page.strip().upper())
+        if dimensions is None:
+            raise ValueError(f"Unknown page size {page!r}: use a named size or specify width_mm and height_mm.")
+    else:
+        dimensions = (float(page["width_mm"]), float(page["height_mm"]))
+    if not all(isfinite(value) and 40 < value <= 558.8 for value in dimensions):
+        raise ValueError("Each page dimension must be over 40 mm and at most 558.8 mm for Word.")
+    return tuple(Twips(Mm(value).twips) for value in dimensions)
 
 
 def setup_section(section, image_page: bool) -> None:
-    section.page_width = Cm(21.0)
-    section.page_height = Cm(29.7)
-    if image_page:
-        section.top_margin = Cm(0)
-        section.bottom_margin = Cm(0)
-        section.left_margin = Cm(0)
-        section.right_margin = Cm(0)
-    else:
-        section.top_margin = Cm(2.0)
-        section.bottom_margin = Cm(2.0)
-        section.left_margin = Cm(2.0)
-        section.right_margin = Cm(2.0)
+    margin = Cm(0 if image_page else 2)
+    section.top_margin = margin
+    section.bottom_margin = margin
+    section.left_margin = margin
+    section.right_margin = margin
 
 
 def configure_styles(doc: Document, design: dict) -> dict:
@@ -91,17 +106,66 @@ def configure_styles(doc: Document, design: dict) -> dict:
     return {"accent": accent, "text": text, "muted": muted, "font": font}
 
 
-def add_full_page_image(doc: Document, path: Path | None, first: bool = False) -> bool:
-    if path is None:
-        return False
+def prepare_page_image(path: Path, crop: tuple, width: int, height: int) -> BytesIO:
+    # Limit oversize images to 300 ppi. Preserve the source's effective resolution
+    # when the source is smaller, so the document doesn't grow through upscaling.
+    ratio = width / height
+    with Image.open(path) as source:
+        image = ImageOps.exif_transpose(source)
+        pixel_width = min(round(width / 914400 * 300), image.width, round(image.height * ratio))
+        pixels = (max(1, pixel_width), max(1, round(pixel_width / ratio)))
+        image = ImageOps.fit(image.convert("RGBA"), pixels, Image.Resampling.LANCZOS, centering=crop)
+        if image.getchannel("A").getextrema() != (255, 255):
+            raise ValueError(f"Full-page image must have an opaque background: {path}")
+        data = BytesIO()
+        image = image.convert("RGB")
+        if source.format == "JPEG":
+            image.save(data, format="JPEG", quality=95, subsampling=0)
+        else:
+            image.save(data, format="PNG")
+    data.seek(0)
+    return data
+
+
+def add_full_page_image(doc: Document, image: tuple[Path, tuple], first: bool = False) -> None:
     if not first:
-        setup_section(doc.add_section(WD_SECTION.NEW_PAGE), True)
+        doc.add_section(WD_SECTION.NEW_PAGE)
+    section = doc.sections[-1]
+    setup_section(section, True)
+    width, height = section.page_width, section.page_height
     paragraph = doc.add_paragraph()
     paragraph.paragraph_format.space_before = Pt(0)
     paragraph.paragraph_format.space_after = Pt(0)
-    paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    paragraph.add_run().add_picture(str(path), width=Cm(21.0), height=Cm(29.7))
-    return True
+    paragraph.paragraph_format.line_spacing = Pt(1)
+    run = paragraph.add_run()
+    run.font.size = Pt(1)
+    inline = run.add_picture(prepare_page_image(*image, width, height), width, height)._inline
+
+    # Keep one drawing in this page's body. Absolute page coordinates bypass
+    # paragraph sizing and behindDoc keeps any editable copyright text on top.
+    anchor = OxmlElement("wp:anchor")
+    for key, value in {
+        "distT": "0", "distB": "0", "distL": "0", "distR": "0", "simplePos": "0",
+        "relativeHeight": "0", "behindDoc": "1", "locked": "0",
+        "layoutInCell": "1", "allowOverlap": "1",
+    }.items():
+        anchor.set(key, value)
+    simple_position = OxmlElement("wp:simplePos")
+    simple_position.set("x", "0")
+    simple_position.set("y", "0")
+    anchor.append(simple_position)
+    for axis in ("H", "V"):
+        position = OxmlElement(f"wp:position{axis}")
+        position.set("relativeFrom", "page")
+        offset = OxmlElement("wp:posOffset")
+        offset.text = "0"
+        position.append(offset)
+        anchor.append(position)
+    anchor.append(inline.find(qn("wp:extent")))
+    anchor.append(OxmlElement("wp:wrapNone"))
+    for name in ("wp:docPr", "wp:cNvGraphicFramePr", "a:graphic"):
+        anchor.append(inline.find(qn(name)))
+    inline.getparent().replace(inline, anchor)
 
 
 def add_text_section(doc: Document) -> None:
@@ -168,6 +232,30 @@ def add_block(doc: Document, block: dict, colors: dict) -> None:
         doc.add_page_break()
 
 
+def add_blocks(doc: Document, blocks: list[dict], colors: dict, base: Path, new_section: bool = False) -> None:
+    needs_text_section = new_section
+    pending_break = False
+    for block in blocks:
+        kind = block.get("type")
+        if kind == "full_page_image":
+            image = resolve_image(block.get("image"), base)
+            if image:
+                add_full_page_image(doc, image)
+                needs_text_section = True
+                pending_break = False
+        elif kind == "page_break":
+            # A section break already starts the next full-page or book section.
+            pending_break = not needs_text_section
+        else:
+            if needs_text_section:
+                add_text_section(doc)
+                needs_text_section = False
+            if pending_break:
+                add_block(doc, {"type": "page_break"}, colors)
+                pending_break = False
+            add_block(doc, block, colors)
+
+
 def add_manual_toc(doc: Document, chapters: list[dict], colors: dict) -> None:
     add_title(doc, "목차", 1, colors)
     add_paragraph(doc, "이 책은 각 장의 흐름을 따라 읽고 바로 실천할 수 있도록 구성했습니다.")
@@ -184,7 +272,8 @@ def add_manual_toc(doc: Document, chapters: list[dict], colors: dict) -> None:
             subtitle.font.size = Pt(12)
 
 
-def add_copyright(doc: Document, meta: dict, colors: dict) -> None:
+def add_copyright(doc: Document, meta: dict, colors: dict, overlay: bool = False) -> None:
+    start = len(doc.paragraphs)
     add_title(doc, "판권", 1, colors)
     for label, value in [
         ("제목", meta.get("title")),
@@ -201,6 +290,14 @@ def add_copyright(doc: Document, meta: dict, colors: dict) -> None:
         add_paragraph(doc, meta["copyright"])
     if meta.get("disclaimer"):
         add_paragraph(doc, meta["disclaimer"])
+    if overlay:
+        # The section has zero margins for the drawing. Insets belong only to
+        # the editable text so the artwork can still reach the paper edges.
+        paragraphs = doc.paragraphs[start:]
+        paragraphs[0].paragraph_format.space_before = Cm(2)
+        for paragraph in paragraphs:
+            paragraph.paragraph_format.left_indent = Cm(2)
+            paragraph.paragraph_format.right_indent = Cm(2)
 
 
 def main() -> None:
@@ -215,12 +312,15 @@ def main() -> None:
     design = data.get("design", {})
 
     doc = Document()
-    setup_section(doc.sections[0], True)
+    section = doc.sections[0]
+    section.page_width, section.page_height = page_dimensions(design.get("page", "A4"))
+    setup_section(section, False)
     colors = configure_styles(doc, design)
 
     cover = resolve_image(design.get("cover_image"), base)
-    if not add_full_page_image(doc, cover, first=True):
-        add_text_section(doc)
+    if cover:
+        add_full_page_image(doc, cover, first=True)
+    else:
         add_title(doc, meta.get("title", "제목"), 1, colors)
         if meta.get("subtitle"):
             add_paragraph(doc, meta["subtitle"], "Subtitle")
@@ -230,30 +330,29 @@ def main() -> None:
     add_text_section(doc)
     add_manual_toc(doc, data.get("chapters", []), colors)
 
-    if data.get("front_matter"):
-        add_text_section(doc)
-        for block in data.get("front_matter", []):
-            add_block(doc, block, colors)
+    add_blocks(doc, data.get("front_matter", []), colors, base, new_section=True)
 
     for index, chapter in enumerate(data.get("chapters", []), 1):
+        part_image = resolve_image(chapter.get("part_image"), base)
+        if part_image:
+            add_full_page_image(doc, part_image)
         chapter_image = resolve_image(chapter.get("image"), base)
-        add_full_page_image(doc, chapter_image)
+        if chapter_image:
+            add_full_page_image(doc, chapter_image)
         add_text_section(doc)
         add_title(doc, f"{chapter.get('number', index)}장. {chapter.get('title', '')}", 1, colors)
         if chapter.get("subtitle"):
             add_paragraph(doc, chapter["subtitle"], "Subtitle")
-        for block in chapter.get("blocks", []):
-            add_block(doc, block, colors)
+        add_blocks(doc, chapter.get("blocks", []), colors, base)
 
-    if data.get("back_matter"):
-        add_text_section(doc)
-        for block in data.get("back_matter", []):
-            add_block(doc, block, colors)
+    add_blocks(doc, data.get("back_matter", []), colors, base, new_section=True)
 
     copyright_background = resolve_image(design.get("copyright_background"), base)
-    add_full_page_image(doc, copyright_background)
-    add_text_section(doc)
-    add_copyright(doc, meta, colors)
+    if copyright_background:
+        add_full_page_image(doc, copyright_background)
+    else:
+        add_text_section(doc)
+    add_copyright(doc, meta, colors, overlay=copyright_background is not None)
 
     out.parent.mkdir(parents=True, exist_ok=True)
     doc.save(out)
