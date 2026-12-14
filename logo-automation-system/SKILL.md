@@ -10,6 +10,8 @@ Run a staged branding workflow: gather a brand brief, analyze optional reference
 ## Core Rules
 
 - Use image generation for raster logo and mockup assets.
+- Before generating real logo or mockup images, check which image generation/editing tools are available in the current Codex environment and use them first. Do not require or check `OPENAI_API_KEY` unless the user explicitly asks to use or verify an API key.
+- When image generation is available, create actual image files rather than only writing prompts. If unavailable, provide production-ready prompts and filenames, and clearly state that the image files were not generated.
 - Generate each logo, variation, and mockup as its own image. Do not create a combined grid unless the user explicitly asks for a contact sheet.
 - Keep logos simple, legible, high-contrast, isolated on a white or transparent-looking background, and suitable for later mockup use.
 - Treat reference images as style references, not objects to copy exactly.
@@ -180,5 +182,6 @@ Final response should summarize:
 ## Failure Handling
 
 - If one image generation fails, retry that item once and continue with the rest.
+- If image generation is unavailable, do not claim completion of image assets; deliver the prompt set and explain what is still needed. Check API keys only when the user explicitly requests it.
 - If reference image analysis is unavailable, continue from the text brief and clearly state that limitation.
 - If brand guideline document creation fails, provide the guideline content in Markdown and mention the document failure.

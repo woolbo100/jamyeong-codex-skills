@@ -87,6 +87,8 @@ Maintain legible contrast. Do not place important text or facial features near c
 
 Use the image generation/editing capability with the uploaded photo included as a reference. Generate each card as a separate image, in order. Include the full shared art-direction lock and the card-specific content in every generation request; do not rely on the model remembering visual details between calls.
 
+Before generating real image files, check which image generation/editing tools are available in the current Codex environment and use them first. Do not require or check `OPENAI_API_KEY` unless the user explicitly asks to use or verify an API key. If image generation or required reference-image editing is unavailable, do not create simple-shape or low-quality placeholders; provide final prompts, recommended ratio, filenames, and placement instead.
+
 Preferred generation strategy:
 
 1. Generate a clean character-led background/composition with intentional text space for both a headline and small body copy.
@@ -125,6 +127,7 @@ Check the full set, not only individual cards:
 Regenerate only failed cards while retaining the lock. Deliver images in card order and include:
 
 - the final card table
+- local image file paths or displayed images, in card order
 - suggested Instagram caption
 - 5–10 relevant hashtags, avoiding spammy repetition
 - optional alt text for accessibility

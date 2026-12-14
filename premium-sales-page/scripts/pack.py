@@ -4,6 +4,11 @@ import json
 from pathlib import Path
 import sys
 
+# Optional classroom packages. Leave the original Python environment intact.
+_extra = Path.home() / ".jamyeong-school" / "lib190" / "py"
+if _extra.is_dir():
+    sys.path.insert(0, str(_extra))
+
 from PIL import Image
 
 MASTER_PIXELS = 60_000_000

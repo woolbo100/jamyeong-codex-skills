@@ -32,7 +32,7 @@ Use this skill when the user wants to create, redesign, or brief a homepage and 
 ## Design And Build Rules
 
 - Use the worksheet to avoid generic content. Do not invent fake testimonials, metrics, client logos, credentials, pricing, or claims.
-- If real images, logos, product photos, or profile photos are missing, use the best available image workflow and clearly note any placeholder placements.
+- If real images, logos, product photos, or profile photos are missing and the user wants generated visuals, check which image generation/editing tools are available in the current Codex environment and use them first. Do not require or check `OPENAI_API_KEY` unless the user explicitly asks to use or verify an API key. If image generation is unavailable, clearly note placeholder placements and provide production-ready prompts instead of claiming images were generated.
 - Prefer existing project conventions when working inside a codebase. For a new project, choose a simple, maintainable stack that can be locally run and verified.
 - Treat SEO basics as part of the homepage brief: page title, meta description, social preview, headings, and meaningful section order.
 - When redesigning an existing homepage, audit existing IA, copy, SEO-sensitive routes, brand assets, and conversion elements before changing structure.

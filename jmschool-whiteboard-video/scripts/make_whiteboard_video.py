@@ -23,7 +23,7 @@ from style_presets import DEFAULT_STYLE, get_style, style_names  # noqa: E402
 
 DEFAULT_VOICE = "ko-KR-SunHiNeural"
 DEFAULT_CTA = "더 배우고 싶다면 자명스쿨 콘텐츠를 확인하세요."
-WORKSPACE = Path("C:/Users/SAMSUNG/Documents/ChatGPT/화이트보드프로젝트")
+WORKSPACE = Path.home() / "Documents/ChatGPT/화이트보드프로젝트"
 SRT_RENDERER_ROOT = WORKSPACE / "srt-whiteboard-animation"
 DEFAULT_FFMPEG = WORKSPACE / "tools/ffmpeg/ffmpeg-9.0.1-essentials_build/bin/ffmpeg.exe"
 DEFAULT_FFPROBE = WORKSPACE / "tools/ffmpeg/ffmpeg-9.0.1-essentials_build/bin/ffprobe.exe"

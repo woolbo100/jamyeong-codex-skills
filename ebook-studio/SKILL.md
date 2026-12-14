@@ -74,7 +74,7 @@ metadata:
 ## 프리셋
 
 - 범용 기본값은 `references/visual-system.md`의 `warm-editorial`이다.
-- 백도화/루모라 작업에는 사용자가 요청한 경우에만 `baekdohwa-luxury` 또는 `lumora-healing`을 쓴다.
+- 사용자가 요청한 경우에만 `burgundy-luxury` 또는 `lavender-healing`을 쓴다.
 - 프리셋은 출발점일 뿐이며 첨부 레퍼런스와 사용자의 명시적 선택이 우선한다.
 
 ## 자동화 스크립트

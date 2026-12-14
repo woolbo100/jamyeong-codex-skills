@@ -1,154 +1,68 @@
-# jamyeong-codex-skills
+# 자명스쿨 Codex Skills v1.9.0
 
-Version: v1.8.0
+## 처음이라면 이 문장을 Codex 채팅에 붙여 넣으세요
 
-`jamyeong-codex-skills` is a collection of Codex skills for Korean content, design, and brand asset production.
+> https://github.com/woolbo100/jamyeong-codex-skills 의 README를 읽고 자명스쿨 통합 설치판 10종을 설치해 줘. 기존 스킬과 개인 파일을 보호하고 필요한 라이브러리는 나에게 확인한 뒤 설치해 줘. 예제 출력 결과와 새 채팅에서 확인할 사항도 알려 줘.
 
-- `jamyeong-picture-book-studio`: 자명 AI 그림책 제작 스튜디오. 이야기, 캐릭터, 장면별 원고와 삽화 프롬프트부터 판형, 펼침면, Canva 편집용 파일까지 구성합니다.
-- `premium-sales-page`: 프리미엄 지식창업 상세페이지 스킬. 전자책, 강의, VOD, 디지털 상품의 판매 기획, 디자인, 고해상도 통합·분할 이미지와 편집 원본을 만듭니다.
-- `ebook-studio`: plans and produces Korean ebooks from a topic, outline, or draft. It helps with editorial structure, manuscript writing, editable Word output, cover direction, copyright-page background imagery, and chapter opener image planning.
-- `brand-sns-content-studio`: turns one topic into brand-aligned Korean content tailored for multiple SNS channels, including channel-specific copy, captions, carousel scripts, short-form video scripts, titles, CTAs, hashtags, and repurposing plans.
-- `logo-automation-system`: creates logo concepts, logo variations, brand-fit mockup prompts/assets, and concise brand guidelines from a brand brief and optional reference images.
-- `one-person-brand-visual-kit`: builds a premium Korean one-person brand system from a founder brief, including Brand DNA, differentiated visual directions, logo, business card, SNS assets, poster, carousel, and motion storyboard guidance.
-- `homepage-brief-to-site`: guides users through a homepage worksheet, turns answers into a design brief, and builds a polished homepage using `design-taste-frontend`.
-- `anime-cardnews-studio`: turns a person photo into a consistent cute adult chibi character and creates Korean Instagram carousel card news with headline/body copy, locked palette, and consistent card-by-card visuals.
-- `motion-graphic-studio`: plans and builds premium motion-graphic videos and Remotion projects for course promos, brand intros, SNS shorts, card-news videos, product explainers, and elegant text-led brand films.
-- `naver-blog-ai-poster`: plans and writes Naver Blog posts, then uses a logged-in browser to enter title/body/tags, insert provided images when possible, and save drafts or publish only when explicitly requested.
+직접 압축을 풀거나 명령어를 입력할 필요가 없습니다. Codex가 파일 저장과 인터넷 사용 권한을 요청할 수 있습니다. 작업 내용을 확인한 뒤 허용해 주세요.
 
-## 주요 기능
+**직접 설치가 필요할 때**　[Windows ZIP 받기](https://github.com/woolbo100/jamyeong-codex-skills/releases/download/v1.9.0/jamyeong-skills-v1.9.0-windows.zip)　·　[Mac 시험판 ZIP 받기](https://github.com/woolbo100/jamyeong-codex-skills/releases/download/v1.9.0/jamyeong-skills-v1.9.0-mac.zip)　·　[Mac 안내](MAC.md)
 
-- 그림책의 캐릭터 일관성, 장면별 한영 프롬프트, 판형과 페이지 구성, 요청 시 삽화 생성과 Canva 편집
-- 지식상품의 구매 흐름 설계, AUTO·PRESET·CUSTOM 디자인 선택, DARK SIGNATURE, 모바일 검수와 판매 플랫폼용 이미지 분할
-- 주제 입력을 바탕으로 제목, 부제, 독자 정의, 한 문장 약속, 목차 설계
-- 한국어 전자책 원고 작성과 장별 학습 목표 구성
-- 사례, 자기점검, 실천 박스, 체크리스트가 포함된 본문 구조화
-- 표지, 판권 배경, 장별 오프너 이미지를 위한 통일된 아트디렉션
-- `book.json` 입력을 편집 가능한 `.docx` 파일로 변환하는 빌드 스크립트
-- Word 스타일 기반 제목, 본문, 인용, 실천 박스, 자동 목차 안내 생성
-- 브랜드 브리프를 바탕으로 9개의 로고 콘셉트 방향 제안
-- 선택한 로고 콘셉트의 9개 세부 변형 제작 워크플로우
-- 브랜드 성격에 맞는 목업 추천과 브랜드 가이드라인 작성
-- 1인 브랜드의 업종, 타깃, 가격대, 고객 감정에 맞는 프리미엄 비주얼 시스템 설계
-- Generic AI 템플릿 느낌을 줄이기 위한 100점 기준 QA 점수표와 88점 품질 게이트
-- 로고, 명함, SNS 프로필/배너, 포스터, 카드뉴스, 모션 스토리보드를 하나의 Brand DNA로 연결
-- 한 주제를 네이버 블로그, 인스타그램, 스레드, 유튜브 쇼츠 등 채널별 원고로 재기획
-- 브랜드 말투, 타깃 감정, 콘텐츠 목적, CTA를 유지한 멀티채널 SNS 콘텐츠 제작
-- 홈페이지 제작 전 필요한 브랜드, 타깃, 전환 목표, 콘텐츠, 자산, 디자인 방향 워크시트 수집
-- 워크시트 답변을 디자인 브리프로 정리하고 `design-taste-frontend` 기반 고급 홈페이지 제작
-- 인물 사진을 바탕으로 동일한 치비/SD 캐릭터가 등장하는 인스타그램 카드뉴스 기획 및 이미지 생성
-- 카드별 제목, 작은 본문, 캐릭터 포즈, 시각 단서를 구성하고 일관된 색상/레이아웃 콘셉트 유지
-- 강의 홍보, 브랜드 인트로, 제품 소개, 쇼츠/릴스용 모션그래픽 기획 및 Remotion 프로젝트 생성
-- 장면 구성표, 카피, 디자인/모션 가이드, 렌더링 가능한 코드 구조까지 한 번에 정리
-- 네이버 블로그용 제목, 본문, CTA, 해시태그를 기획하고 로그인된 브라우저에서 편집기에 입력
-- 기본은 임시저장, 사용자가 명시적으로 요청한 경우에만 공개 발행 또는 예약발행 수행
+GitHub 회원가입과 Git 설치는 필요 없습니다. Windows는 ZIP을 **모두 압축 풀기** 한 다음 **01_자명스쿨_통합설치.cmd**를 두 번 클릭하세요. Mac용은 실제 Mac에서 검증하기 전인 시험판입니다. 같은 이름의 .command 파일을 사용합니다. 부족한 라이브러리 목록이 표시되면 동의할 때만 Y와 Enter를 누르세요.
 
-## 저장소 구조
+## 수업 전 준비
 
-```text
-jamyeong-picture-book-studio/
-premium-sales-page/
+- [Codex](https://openai.com/codex/), [Node.js LTS](https://nodejs.org/), [Python 3.10 이상](https://www.python.org/downloads/) 중 없는 것만 준비합니다. Windows에서 Python 설치 시 PATH 추가 항목이 보이면 선택하세요. 설치 후 Codex를 다시 여세요.
+- 상세페이지에는 기존 Chrome 또는 Windows의 Edge를 활용합니다. Mac은 Chrome을 응용 프로그램에 넣어 주세요. 호환되는 Playwright 브라우저도 가능합니다.
+- 설치 프로그램은 필요한 Pillow, python-docx, Playwright와 그 필수 구성 요소만 확인합니다. 사용자 전용 폴더에 받으며 관리자 권한을 요구하지 않습니다.
+- 그림책 삽화와 디자인은 현재 채팅의 기본 ImageGen을 우선 사용합니다. 별도 이미지 프로그램이나 API 키를 요구하지 않습니다. 그림책을 Canva에서 편집할 때만 Canva를 연결하세요.
+- 모션그래픽은 스킬만 포함합니다. 영상 제작 도구와 Docker, Vercel, Supabase는 설치하지 않습니다.
 
-brand-sns-content-studio/
-|-- SKILL.md
-|-- agents/
-`-- references/
+## 설치가 끝나면
 
-ebook-studio/
-|-- SKILL.md
-|-- agents/
-|-- assets/
-|-- references/
-|-- scripts/
-`-- templates/
+새 Codex 채팅에서 “자명스쿨 스킬 10종과 이미지 생성 도구가 보이는지 확인하고 그림책 첫 장면을 기획해 줘”라고 요청하세요. 목록이 갱신되지 않으면 앱을 다시 여세요. 설치 프로그램은 예제 전자책 DOCX와 상세페이지 HTML·PNG, 그림책 한 장면의 편집 준비 자료를 만듭니다. 예제 그림에는 검사용 PNG를 재사용합니다. 실제 삽화 생성과 Canva 저장은 별도 실습입니다.
 
-logo-automation-system/
-`-- SKILL.md
+| 파일 | 언제 쓰나요 |
+|---|---|
+| 01 통합설치 | 없는 스킬만 설치합니다. 기존 스킬은 유지합니다. |
+| 02 설치상태 확인 | 설치본과 실습 파일 출력을 점검합니다. 임시 예제는 검사 후 정리됩니다. |
+| 03 스킬 업데이트 | 최신 수업 ZIP에서 실행하세요. 이 패키지에 담긴 버전으로 업데이트합니다. |
+| 04 최근설치 복구 | 최근 설치나 업데이트에서 바뀐 스킬을 되돌립니다. 수정된 파일이 있으면 중단합니다. |
 
-one-person-brand-visual-kit/
-|-- SKILL.md
-|-- agents/
-`-- references/
+신규 설치는 `~/.agents/skills`를 사용합니다. 기존 `~/.codex/skills`의 원본은 03 실행 시 제자리에서 업데이트합니다. v1.8.0 공개 원본과 다른 파일이나 중복이 있으면 보존합니다. 설치 후 개인 파일을 넣지 말고 작업 자료는 별도 폴더에 보관하세요. 백업 및 예제는 `~/.jamyeong-school/history`에 있습니다. 최근 변경에 포함된 전용 라이브러리도 변경 내용이 그대로라면 복원합니다. 나중에 별도로 추가한 라이브러리는 유지됩니다.
 
-homepage-brief-to-site/
-|-- SKILL.md
-|-- agents/
-`-- references/
+실패하면 설치 창의 마지막 안내를 Codex에 보여 주세요. 실행 중 인터넷이 끊겼다면 연결 후 재시도하세요. 중단된 작업이 있으면 04로 복구하세요. 시스템이 실행을 차단하면 보안 설정을 끄지 말고 위의 Codex 설치 방법을 사용하세요.
 
-anime-cardnews-studio/
-|-- SKILL.md
-|-- agents/
-`-- references/
+## 통합판에 포함된 스킬 10종
 
-motion-graphic-studio/
-|-- SKILL.md
-|-- agents/
-`-- references/
+| 수업 | 스킬 이름 |
+|---|---|
+| 그림책 스튜디오 | jamyeong-picture-book-studio |
+| 전자책 스튜디오 | ebook-studio |
+| 프리미엄 상세페이지 | premium-sales-page |
+| 1인 브랜드 디자인 | one-person-brand-visual-kit |
+| 브랜드 SNS 콘텐츠 | brand-sns-content-studio |
+| 로고 제작 | logo-automation-system |
+| 애니메이션 카드뉴스 | anime-cardnews-studio |
+| 홈페이지 기획 | homepage-brief-to-site |
+| 네이버 블로그 | naver-blog-ai-poster |
+| 모션그래픽 기획 | motion-graphic-studio |
 
-naver-blog-ai-poster/
-|-- SKILL.md
-|-- agents/
-`-- references/
-```
+홈페이지 구현에는 별도 design-taste-frontend 스킬, 네이버 자동 입력에는 로그인된 브라우저와 제어 도구가 필요합니다.
 
-## 설치 방법
+저장소에만 보관하는 4종은 funding-detail-page, jamyung-detail-page-persuasion, jmschool-free-tts, jmschool-whiteboard-video입니다. 통합 설치 및 배포 ZIP에서 제외합니다.
 
-Codex 스킬 폴더에 이 저장소의 원하는 스킬 폴더를 복사합니다.
+## Codex가 링크 설치를 진행하는 방법
 
-```powershell
-git clone https://github.com/woolbo100/jamyeong-codex-skills.git
-cd .\jamyeong-codex-skills
-Copy-Item -Recurse -Force .\ebook-studio "$env:USERPROFILE\.codex\skills\ebook-studio"
-Copy-Item -Recurse -Force .\brand-sns-content-studio "$env:USERPROFILE\.codex\skills\brand-sns-content-studio"
-Copy-Item -Recurse -Force .\logo-automation-system "$env:USERPROFILE\.codex\skills\logo-automation-system"
-Copy-Item -Recurse -Force .\one-person-brand-visual-kit "$env:USERPROFILE\.codex\skills\one-person-brand-visual-kit"
-Copy-Item -Recurse -Force .\homepage-brief-to-site "$env:USERPROFILE\.codex\skills\homepage-brief-to-site"
-Copy-Item -Recurse -Force .\anime-cardnews-studio "$env:USERPROFILE\.codex\skills\anime-cardnews-studio"
-Copy-Item -Recurse -Force .\motion-graphic-studio "$env:USERPROFILE\.codex\skills\motion-graphic-studio"
-Copy-Item -Recurse -Force .\naver-blog-ai-poster "$env:USERPROFILE\.codex\skills\naver-blog-ai-poster"
-```
+사용자가 설치를 요청한 경우에만 진행하세요. 링크를 검토해 달라는 요청이면 설치하지 마세요.
 
-macOS 또는 Linux에서는 다음처럼 복사할 수 있습니다.
+1. 운영체제와 현재 사용자, Python 3.10 이상, Node.js LTS 및 npm, 브라우저를 확인하세요. Git과 GitHub 로그인을 요구하지 마세요. 기존 프로그램은 유지하고 부족한 프로그램만 안내하세요.
+2. 이 README 상단의 현재 운영체제용 고정 버전 ZIP과 같은 릴리스의 [SHA256SUMS.txt](https://github.com/woolbo100/jamyeong-codex-skills/releases/download/v1.9.0/SHA256SUMS.txt)를 새 임시 폴더에 다운로드합니다. 해시 일치와 압축 경로 안전성을 확인한 후 새 폴더에 풀고 VERSION이 v1.9.0인지 확인합니다. 불일치나 다운로드 실패 시 실행하지 말고 원인을 알리세요.
+3. 패키지 루트에서 Windows는 python을 우선하고 없으면 py -3, Mac은 python3으로 `-X utf8 -B installer/setup.py plan`을 실행하세요. 보호 항목이 있으면 종료값 2가 나올 수 있습니다. 목록과 경로를 알려 주고 개인 파일은 건너뜁니다.
+4. 필요한 라이브러리가 있으면 항목과 전용 설치 위치를 설명하고 사용자 동의를 받은 뒤에만 `--approved-libs`를 붙이세요. 설치와 실습에는 같은 Python 버전을 사용합니다. 같은 Python으로 `-X utf8 -B installer/setup.py install`을 실행합니다. 사용자가 업데이트를 요청한 경우에만 install 대신 update를 사용하세요. 관리자 권한과 전역 설치를 피합니다.
+5. 같은 방법으로 check를 실행하고 보호 항목, 실제 출력 결과와 한계를 보고하세요. 종료값 0은 검사 통과, 1은 오류, 2는 부분 완료 또는 확인 필요입니다. 파일 설치와 앱의 실제 인식을 구분하세요. 현재 도구 목록에서 ImageGen을 확인하고 새 채팅에서 10종을 재확인하도록 안내하세요. 복구는 사용자 요청 시 restore로 실행합니다.
 
-```bash
-git clone https://github.com/woolbo100/jamyeong-codex-skills.git
-cd jamyeong-codex-skills
-mkdir -p ~/.codex/skills
-cp -R ebook-studio ~/.codex/skills/ebook-studio
-cp -R brand-sns-content-studio ~/.codex/skills/brand-sns-content-studio
-cp -R logo-automation-system ~/.codex/skills/logo-automation-system
-cp -R one-person-brand-visual-kit ~/.codex/skills/one-person-brand-visual-kit
-cp -R homepage-brief-to-site ~/.codex/skills/homepage-brief-to-site
-cp -R anime-cardnews-studio ~/.codex/skills/anime-cardnews-studio
-cp -R motion-graphic-studio ~/.codex/skills/motion-graphic-studio
-cp -R naver-blog-ai-poster ~/.codex/skills/naver-blog-ai-poster
-```
 
-설치 후 새 Codex 작업에서 `$ebook-studio`, `$brand-sns-content-studio`, `$logo-automation-system`, `$one-person-brand-visual-kit`, `$homepage-brief-to-site`, `$anime-cardnews-studio`, `$motion-graphic-studio`, 또는 `$naver-blog-ai-poster`로 호출할 수 있습니다.
-
-### 그림책과 프리미엄 상세페이지 설치
-
-[저장소 ZIP](https://github.com/woolbo100/jamyeong-codex-skills/archive/refs/heads/main.zip)을 내려받아 압축을 풀거나 위의 Git 명령으로 저장소를 받습니다. 내려받은 저장소 폴더에서 다음 명령을 실행합니다.
-
-Windows PowerShell
-
-```powershell
-$skillDir = Join-Path $env:USERPROFILE '.agents\skills'
-New-Item -ItemType Directory -Force $skillDir | Out-Null
-Copy-Item -Recurse -Force .\jamyeong-picture-book-studio, .\premium-sales-page -Destination $skillDir
-```
-
-macOS 또는 Linux
-
-```bash
-mkdir -p ~/.agents/skills
-cp -R jamyeong-picture-book-studio premium-sales-page ~/.agents/skills/
-```
-
-새 Codex 채팅에서 `$jamyeong-picture-book-studio` 또는 `$premium-sales-page`를 선택합니다. 이미지 생성·Canva 도구와 상세페이지 렌더링 준비는 각 스킬의 안내를 참고하세요. [그림책 사용 안내](jamyeong-picture-book-studio/README.md) · [상세페이지 사용 안내](premium-sales-page/README.md)
-
-`motion-graphic-studio` GitHub 폴더 링크:
-
-<https://github.com/woolbo100/jamyeong-codex-skills/tree/main/motion-graphic-studio>
 
 ## 사용 예시
 
@@ -202,6 +116,10 @@ $naver-blog-ai-poster
 
 ## 변경 이력
 
+### v1.9.0 통합 설치판
+
+운영체제별 패키지와 설치, 보호, 복구, 실습 출력 검사를 추가했습니다.
+
 ### v1.8.0 신규 스킬 2종
 
 - 자명 AI 그림책 제작 스튜디오 v0.4.1 등록. 서체와 프리미엄 본문 디자인, Canva 편집 안내, 입력 예제와 검사 규칙을 함께 제공합니다.
@@ -211,19 +129,7 @@ $naver-blog-ai-poster
 
 `ebook-studio`의 표지, 부·장 간지, 판권 배경, 전면 삽화가 지정 판형의 네 가장자리까지 차도록 바뀌었습니다. 기본 판형은 A4 세로입니다. 전면 이미지는 비율을 유지해 크롭하고, 판권 문구는 배경과 같은 쪽에서 Word로 편집할 수 있습니다. 기존 `book.json`에서 `design.page`가 `A5`라면 A5로 출력됩니다. A4가 필요하면 `A4`로 바꾸세요.
 
-기존 설치본을 업데이트할 때는 저장소에서 `ebook-studio` 폴더의 **내용**을 기존 스킬 폴더 안에 덮어씁니다. 기존 폴더 안에 `ebook-studio`가 한 겹 더 생기지 않도록 확인하세요. 새 설치는 위와 같이 스킬 폴더를 통째로 복사합니다.
-
-## DOCX 빌드
-
-`ebook-studio/scripts/build_ebook.py`에는 `python-docx`와 `Pillow`가 필요합니다.
-
-```bash
-python -m pip install python-docx Pillow
-python ebook-studio/scripts/build_ebook.py book.json output.docx
-```
-
-입력 스키마는 `ebook-studio/references/book-schema.md`에서 확인할 수 있습니다. 시작 템플릿은 `ebook-studio/assets/book-template.json`입니다.
 
 ## 라이선스
 
-MIT License. 자세한 내용은 [LICENSE](LICENSE)를 확인하세요.
+MIT License. [LICENSE](LICENSE)를 확인하세요.

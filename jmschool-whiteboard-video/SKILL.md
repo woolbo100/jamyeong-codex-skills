@@ -21,7 +21,7 @@ Use this skill to create a clean, professional explainer-style whiteboard animat
 
 Prefer the installed open-source renderer at:
 
-`C:\Users\SAMSUNG\Documents\ChatGPT\화이트보드프로젝트\srt-whiteboard-animation`
+`~/Documents/ChatGPT/화이트보드프로젝트/srt-whiteboard-animation`
 
 Use its `scripts/render_stream_whiteboard.py` for the progressive drawing effect. Use HyperFrames only when the user explicitly asks for extra HTML/CSS motion packaging, title sequences, or a richer composition pass. Do not claim HyperFrames was used unless it actually was.
 

@@ -95,6 +95,25 @@ function makeSource(stage, file, model) {
   return source;
 }
 
+// Use the classroom runtime when no project override was requested.
+const userHome = require('node:os').homedir();
+const runtime = path.join(userHome,'.jamyeong-school','lib190');
+if (!process.env.PREMIUM_PLAYWRIGHT) {
+  for (const modulePath of ['playwright',path.join(runtime,'node_modules','playwright'),
+      path.join(userHome,'.cache','codex-runtimes','codex-primary-runtime','dependencies','node','node_modules','playwright')]) {
+    try { require.resolve(modulePath); process.env.PREMIUM_PLAYWRIGHT=modulePath; break; } catch {}
+  }
+}
+if (!process.env.PREMIUM_PYTHON && fs.existsSync(path.join(runtime,'python.txt'))) {
+  const exe=fs.readFileSync(path.join(runtime,'python.txt'),'utf8').trim();
+  if (fs.existsSync(exe)) process.env.PREMIUM_PYTHON=exe;
+}
+if (process.platform==='darwin' && !process.env.PREMIUM_BROWSER) {
+  const browsers=['Google Chrome','Microsoft Edge'].map(n=>'/Applications/'+n+'.app/Contents/MacOS/'+n);
+  const found=browsers.find(b=>fs.existsSync(b));
+  if (found) process.env.PREMIUM_BROWSER=found;
+}
+
 function playwright() {
   try { return require(process.env.PREMIUM_PLAYWRIGHT || 'playwright'); }
   catch {
