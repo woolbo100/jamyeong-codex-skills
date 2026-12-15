@@ -1,4 +1,4 @@
-"""자명스쿨 v1.9.0. Standard library only. No elevation, shell commands or deletion."""
+"""자명스쿨 v1.9.1. Standard library only. No elevation, shell commands or deletion."""
 import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile, uuid, zipfile
 from pathlib import Path as P
 
@@ -217,7 +217,7 @@ def main():
         require(input('최근 설치에서 바뀐 스킬을 복원할까요? Y 입력 > ').strip().lower()=='y','취소했습니다.')
         rollback(jobs[0]);return 0
     require(all((p/'done').exists() for p in jobs),'이전 설치가 중단되었습니다. 먼저 복구를 실행하세요.')
-    print('자명스쿨 v1.9.0  [1/4] 설치 위치와 중복 검사',AG)
+    print('자명스쿨 v1.9.1  [1/4] 설치 위치와 중복 검사',AG)
     old,current=read(HERE/'legacy.json'),read(HERE/'current.json')
     hits=scan()
     paths={}; changes=[]; blocked=[]

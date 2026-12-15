@@ -222,7 +222,7 @@ def render(root, node, cli, chrome, paths):
     test = root/"src/studio-check.tsx"
     if not test.exists():
         shutil.copyfile(HERE/"check.tsx",test)
-    elif test.read_bytes() != (HERE/"check.tsx").read_bytes():
+    elif test.read_text(encoding="utf-8") != (HERE/"check.tsx").read_text(encoding="utf-8"):
         raise RuntimeError("수정된 src/studio-check.tsx를 보호합니다. 새 폴더에서 검사하세요.")
     if not sound.exists():
         audio(sound)

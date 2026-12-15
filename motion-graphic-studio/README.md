@@ -13,7 +13,7 @@
 
 ## 스킬 설치 및 업데이트
 
-[GitHub main의 수강생용 폴더](https://github.com/woolbo100/jamyeong-codex-skills/tree/main/motion-graphic-studio)를 사용하세요. 이번 변경은 기존 통합판 릴리스 ZIP에 들어 있지 않습니다. 통합판의 01 설치와 03 업데이트는 해당 ZIP에 담긴 파일만 사용합니다.
+[GitHub main의 수강생용 폴더](https://github.com/woolbo100/jamyeong-codex-skills/tree/main/motion-graphic-studio)를 사용하세요. **[통합 설치판 v1.9.1](https://github.com/woolbo100/jamyeong-codex-skills/releases/tag/v1.9.1)에 이 스킬이 포함됩니다.** 통합판을 사용하면 아래 단독 설치는 건너뛰고 환경 준비 프롬프트로 진행하세요. 처음에는 새 ZIP의 01 통합설치, 기존 수강생은 03 스킬 업데이트를 사용합니다.
 
 **처음 설치할 때**
 

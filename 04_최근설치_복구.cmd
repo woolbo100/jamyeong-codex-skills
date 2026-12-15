@@ -4,7 +4,7 @@ chcp 65001 >nul
 pushd "%~dp0" || exit /b 1
 set "PYTHONUTF8=1"
 set "PYTHONUNBUFFERED=1"
-echo 자명스쿨 v1.9.0  -  잠시만 기다려 주세요.
+echo 자명스쿨 v1.9.1  -  잠시만 기다려 주세요.
 if not exist "installer\setup.py" goto unpack
 if defined VIRTUAL_ENV if exist "%VIRTUAL_ENV%\Scripts\python.exe" goto venv
 where python.exe >nul 2>&1 && python -c "import sys;sys.exit(sys.version_info < (3,10))" >nul 2>&1 && goto python

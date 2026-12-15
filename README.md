@@ -1,14 +1,18 @@
-# 자명스쿨 Codex Skills v1.9.0
+# 자명스쿨 Codex Skills v1.9.1
 
 ## 처음이라면 이 문장을 Codex 채팅에 붙여 넣으세요
 
-> https://github.com/woolbo100/jamyeong-codex-skills 의 README를 읽고 자명스쿨 통합 설치판 10종을 설치해 줘. 기존 스킬과 개인 파일을 보호하고 필요한 라이브러리는 나에게 확인한 뒤 설치해 줘. 예제 출력 결과와 새 채팅에서 확인할 사항도 알려 줘.
+> https://github.com/woolbo100/jamyeong-codex-skills 의 README를 읽고 자명스쿨 통합 설치판 v1.9.1의 스킬 10종을 설치해 줘. 기존 스킬과 개인 파일을 보호하고 필요한 라이브러리는 나에게 확인한 뒤 설치해 줘. 예제 출력 결과와 새 채팅에서 확인할 사항도 알려 줘.
+
+## 이미 설치했다면 이 문장을 사용하세요
+
+> https://github.com/woolbo100/jamyeong-codex-skills 의 README를 읽고 자명스쿨 통합 설치판 v1.9.1로 업데이트해 줘. 개인 수정본은 보호하고, 모션그래픽 스킬 v1.9.0과 나머지 9종의 상태를 확인해 줘.
 
 직접 압축을 풀거나 명령어를 입력할 필요가 없습니다. Codex가 파일 저장과 인터넷 사용 권한을 요청할 수 있습니다. 작업 내용을 확인한 뒤 허용해 주세요.
 
-**직접 설치가 필요할 때**　[Windows ZIP 받기](https://github.com/woolbo100/jamyeong-codex-skills/releases/download/v1.9.0/jamyeong-skills-v1.9.0-windows.zip)　·　[Mac 시험판 ZIP 받기](https://github.com/woolbo100/jamyeong-codex-skills/releases/download/v1.9.0/jamyeong-skills-v1.9.0-mac.zip)　·　[Mac 안내](MAC.md)
+**직접 설치가 필요할 때**　[Windows ZIP 받기](https://github.com/woolbo100/jamyeong-codex-skills/releases/download/v1.9.1/jamyeong-skills-v1.9.1-windows.zip)　·　[Mac 시험판 ZIP 받기](https://github.com/woolbo100/jamyeong-codex-skills/releases/download/v1.9.1/jamyeong-skills-v1.9.1-mac.zip)　·　[Mac 안내](MAC.md)
 
-GitHub 회원가입과 Git 설치는 필요 없습니다. Windows는 ZIP을 **모두 압축 풀기** 한 다음 **01_자명스쿨_통합설치.cmd**를 두 번 클릭하세요. Mac용은 실제 Mac에서 검증하기 전인 시험판입니다. 같은 이름의 .command 파일을 사용합니다. 부족한 라이브러리 목록이 표시되면 동의할 때만 Y와 Enter를 누르세요.
+통합 ZIP 설치에는 GitHub 회원가입과 Git 설치가 필요 없습니다. 기존 수강생은 새 ZIP의 **03_스킬_업데이트**를 실행하세요. 처음 설치하는 Windows 수강생은 ZIP을 **모두 압축 풀기** 한 다음 **01_자명스쿨_통합설치.cmd**를 두 번 클릭하세요. Mac용은 실제 Mac에서 검증하기 전인 시험판입니다. 같은 이름의 .command 파일을 사용합니다. 부족한 라이브러리 목록이 표시되면 동의할 때만 Y와 Enter를 누르세요.
 
 ## 수업 전 준비
 
@@ -16,7 +20,16 @@ GitHub 회원가입과 Git 설치는 필요 없습니다. Windows는 ZIP을 **�
 - 상세페이지에는 기존 Chrome 또는 Windows의 Edge를 활용합니다. Mac은 Chrome을 응용 프로그램에 넣어 주세요. 호환되는 Playwright 브라우저도 가능합니다.
 - 설치 프로그램은 필요한 Pillow, python-docx, Playwright와 그 필수 구성 요소만 확인합니다. 사용자 전용 폴더에 받으며 관리자 권한을 요구하지 않습니다.
 - 그림책 삽화와 디자인은 현재 채팅의 기본 ImageGen을 우선 사용합니다. 별도 이미지 프로그램이나 API 키를 요구하지 않습니다. 그림책을 Canva에서 편집할 때만 Canva를 연결하세요.
-- 모션그래픽은 스킬만 포함합니다. 영상 제작 도구와 Docker, Vercel, Supabase는 설치하지 않습니다.
+- [모션그래픽 스튜디오 v1.9.0](motion-graphic-studio/README.md)이 포함되어 별도 스킬 설치가 필요 없습니다. 영상 실습에는 위 3종과 [Git](https://git-scm.com/downloads/)이 필요합니다. Windows에서는 x64 Node.js를 사용하세요.
+- 영상 도구는 첫 실습에서 동의 후 프로젝트에 준비합니다. 기본 영상에는 Remotion 내장 FFmpeg를 사용합니다.
+
+## 모션그래픽 첫 실습
+
+설치 또는 업데이트 후 새 Codex 채팅에 아래 문장을 입력하세요.
+
+> $motion-graphic-studio로 내 문서의 ‘첫 모션 수업’ 폴더에서 영상 환경을 점검해 줘. 필요한 설치 목록을 알려주고 내가 승인하면 준비한 뒤 한글과 효과음이 들어간 3초 MP4를 만들어 확인해 줘.
+
+Windows x64의 새 프로젝트에서 3초 영상 출력과 반복 실행을 확인했습니다. 초기화된 Windows PC와 실제 Mac, 선택형 NumPy·Pillow·독립형 FFmpeg·FFprobe 설치는 미검증입니다.
 
 ## 설치가 끝나면
 
@@ -29,7 +42,7 @@ GitHub 회원가입과 Git 설치는 필요 없습니다. Windows는 ZIP을 **�
 | 03 스킬 업데이트 | 최신 수업 ZIP에서 실행하세요. 이 패키지에 담긴 버전으로 업데이트합니다. |
 | 04 최근설치 복구 | 최근 설치나 업데이트에서 바뀐 스킬을 되돌립니다. 수정된 파일이 있으면 중단합니다. |
 
-신규 설치는 `~/.agents/skills`를 사용합니다. 기존 `~/.codex/skills`의 원본은 03 실행 시 제자리에서 업데이트합니다. v1.8.0 공개 원본과 다른 파일이나 중복이 있으면 보존합니다. 설치 후 개인 파일을 넣지 말고 작업 자료는 별도 폴더에 보관하세요. 백업 및 예제는 `~/.jamyeong-school/history`에 있습니다. 최근 변경에 포함된 전용 라이브러리도 변경 내용이 그대로라면 복원합니다. 나중에 별도로 추가한 라이브러리는 유지됩니다.
+신규 설치는 `~/.agents/skills`를 사용합니다. 기존 `~/.codex/skills`의 원본은 03 실행 시 제자리에서 업데이트합니다. 공개 원본에서 개인이 수정한 파일이나 중복 설치본은 보존합니다. 설치 후 개인 파일을 넣지 말고 작업 자료는 별도 폴더에 보관하세요. 백업 및 예제는 `~/.jamyeong-school/history`에 있습니다. 최근 변경에 포함된 전용 라이브러리도 변경 내용이 그대로라면 복원합니다. 나중에 별도로 추가한 라이브러리는 유지됩니다.
 
 실패하면 설치 창의 마지막 안내를 Codex에 보여 주세요. 실행 중 인터넷이 끊겼다면 연결 후 재시도하세요. 중단된 작업이 있으면 04로 복구하세요. 시스템이 실행을 차단하면 보안 설정을 끄지 말고 위의 Codex 설치 방법을 사용하세요.
 
@@ -46,7 +59,7 @@ GitHub 회원가입과 Git 설치는 필요 없습니다. Windows는 ZIP을 **�
 | 애니메이션 카드뉴스 | anime-cardnews-studio |
 | 홈페이지 기획 | homepage-brief-to-site |
 | 네이버 블로그 | naver-blog-ai-poster |
-| 모션그래픽 기획 | motion-graphic-studio |
+| 모션그래픽 제작 및 환경 준비 | motion-graphic-studio |
 
 홈페이지 구현에는 별도 design-taste-frontend 스킬, 네이버 자동 입력에는 로그인된 브라우저와 제어 도구가 필요합니다.
 
@@ -57,7 +70,7 @@ GitHub 회원가입과 Git 설치는 필요 없습니다. Windows는 ZIP을 **�
 사용자가 설치를 요청한 경우에만 진행하세요. 링크를 검토해 달라는 요청이면 설치하지 마세요.
 
 1. 운영체제와 현재 사용자, Python 3.10 이상, Node.js LTS 및 npm, 브라우저를 확인하세요. Git과 GitHub 로그인을 요구하지 마세요. 기존 프로그램은 유지하고 부족한 프로그램만 안내하세요.
-2. 이 README 상단의 현재 운영체제용 고정 버전 ZIP과 같은 릴리스의 [SHA256SUMS.txt](https://github.com/woolbo100/jamyeong-codex-skills/releases/download/v1.9.0/SHA256SUMS.txt)를 새 임시 폴더에 다운로드합니다. 해시 일치와 압축 경로 안전성을 확인한 후 새 폴더에 풀고 VERSION이 v1.9.0인지 확인합니다. 불일치나 다운로드 실패 시 실행하지 말고 원인을 알리세요.
+2. 이 README 상단의 현재 운영체제용 고정 버전 ZIP과 같은 릴리스의 [SHA256SUMS.txt](https://github.com/woolbo100/jamyeong-codex-skills/releases/download/v1.9.1/SHA256SUMS.txt)를 새 임시 폴더에 다운로드합니다. 해시 일치와 압축 경로 안전성을 확인한 후 새 폴더에 풀고 VERSION이 v1.9.1인지 확인합니다. 불일치나 다운로드 실패 시 실행하지 말고 원인을 알리세요.
 3. 패키지 루트에서 Windows는 python을 우선하고 없으면 py -3, Mac은 python3으로 `-X utf8 -B installer/setup.py plan`을 실행하세요. 보호 항목이 있으면 종료값 2가 나올 수 있습니다. 목록과 경로를 알려 주고 개인 파일은 건너뜁니다.
 4. 필요한 라이브러리가 있으면 항목과 전용 설치 위치를 설명하고 사용자 동의를 받은 뒤에만 `--approved-libs`를 붙이세요. 설치와 실습에는 같은 Python 버전을 사용합니다. 같은 Python으로 `-X utf8 -B installer/setup.py install`을 실행합니다. 사용자가 업데이트를 요청한 경우에만 install 대신 update를 사용하세요. 관리자 권한과 전역 설치를 피합니다.
 5. 같은 방법으로 check를 실행하고 보호 항목, 실제 출력 결과와 한계를 보고하세요. 종료값 0은 검사 통과, 1은 오류, 2는 부분 완료 또는 확인 필요입니다. 파일 설치와 앱의 실제 인식을 구분하세요. 현재 도구 목록에서 ImageGen을 확인하고 새 채팅에서 10종을 재확인하도록 안내하세요. 복구는 사용자 요청 시 restore로 실행합니다.
@@ -115,6 +128,10 @@ $naver-blog-ai-poster
 ```
 
 ## 변경 이력
+
+### v1.9.1 통합 설치판
+
+모션그래픽 스튜디오 v1.9.0을 포함합니다. 기존 통합판 v1.9.0의 나머지 9개 스킬은 그대로 유지합니다.
 
 ### v1.9.0 통합 설치판
 

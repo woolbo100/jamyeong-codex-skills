@@ -159,13 +159,13 @@
   },
   "motion-graphic-studio": {
     "CHANGELOG.md": "65fed714d85a29d8ca121c6b8d63a93a5552581c00e62a005c33b6d7a0c19431",
-    "README.md": "b07d71aa9ffbb67fcb28236a73822118cc1a4ac3717e579310e30935752d481d",
+    "README.md": "1cce335f8353ced7d21b85e8427a2153da95e73557a5de193e4588cf6416e1da",
     "SKILL.md": "ae2b8389eedf0d9e9c079cf5380d6de2d44ec32d6cdfc828b9add9270823e8b5",
     "agents/openai.yaml": "06a36b5c6b612a0b041c54e022b6359cfe52d236c61ba29066006a1ed34b17f8",
     "references/design-direction.md": "74cd7f7573ee09f296bb4f17ed154588275d1fe1ae7e816e5ee3bbcf5602257a",
     "references/remotion-build.md": "da1ca082e09bd1f7a8780d99a1684680597d2cfa1694bd2426aa79ab3d19ede0",
     "scripts/check.tsx": "eea62068a93420c00f43ccd5e681f00662d2fd7d7fbdd3a9dfb67296e505079f",
-    "scripts/setup.py": "925a1a49feb3ea3d2f87bb5bad6b52e6bf1bffc4858c2dc64c3eaba2df026b32",
+    "scripts/setup.py": "30299ea3ca44471e04b922881344b91f9e9a6d1665f2c109696f42ff30f71859",
     "scripts/starter.json": "a903e0e3176312aa1b29c47cc14d03bde0a4a700beb92a3074848bd0332160a0"
   }
 }
